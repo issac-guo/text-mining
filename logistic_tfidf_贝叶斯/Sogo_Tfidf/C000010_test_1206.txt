@@ -1,0 +1,8 @@
+hsdpa high speed downlink package access 高速 下行 链路 分组 接入 hsdpa 一种 基于 分组 数据服务 增强 移动 数据传输 下行 部分
+刚刚 萌芽 eudch 增强 上行 链路 数据通道 用于 上行 链路 hsdpa wcdma 下行 链路 mhz 带宽 内部 提供 最大 数据 传输速率 达到 mbps 实际 平均 速率 mbps mbps 之间
+进一步 升级 有望 速率 提高 mbps hsdpa 目标 提供 更 高 数据 速率 一致的 qos 服务质量
+还 提供 同一 接收器 传送 语音 数据 能力 技术 上 hsdpa 主要 软件 实现
+情况 并非 总是 必须 g 基站 手机 做 改造 改造 包括 使用 适应 调制 编码 amc 混合 自动 重传 请求 h arq 快速 蜂窝 搜索 mimo 输入 输出 天线
+wcdma 中 通常 使用 qpsk 相比 hsdpa 还 必须 改用 qam 调制 hsdpa 来自 第三代 合作伙伴 项目 gpp 组织 控制 wcdma 规范
+组织 打算 hsdpa 包括 规范 版中 版中 包含 天线 改造 版 提供 增强 互联网协议 ip 支持
+现在 包括 安捷伦 ubinetics 在内 公司 正在 提供 hsdpa 测试 系统 picochip 公司 正在 提供 一种 hsdpa 基站 参考 设计 硅 芯片 方面 贝尔实验室 高通公司 诺基亚公司 正在 研究 技术 几家 公司

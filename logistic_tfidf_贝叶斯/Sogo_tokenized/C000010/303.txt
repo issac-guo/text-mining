@@ -1,0 +1,8 @@
+enet 硅谷动力 消息 本周一 ibm 公司 推出 新 soa 平台 工具 倡仪 旨在 进一步 扩大 ibm 主机 soa 市场 份额
+此举 帮助 用户 处理 商务 流程 应用程序 使 z 型 大型 主机 进入 全球 运算 市场 soa 大型 主机 运算 能力 提高 数倍
+ibm 公司 软件 部门 主管 steve mills 称 大型 主机 工作 任务 不断 增加 it 业 此消彼长 节省 劳动 成本 推动 大型 主机 任务 增加 主要 原因
+ibm 公司 rational 软件 部门 知名 工程师 hayden lindsey 称 ibm 公司 新 计划 推出 用户 进一步 增强 大型 主机 处理速度 不用 多个 服务器 上 分配任务 客户 意识 多个 设备 上 分配任务 还 z 大型 主机 上 增加 任务量 更为 合算
+汉纳 兄弟 连锁 超市 cio bill homa 称 管理 大型 主机 管理 大量的 windows 服务器 更 容易 少量 员工 管理 大型 主机 设备 担负 公司 约 工作量
+过去 曾试 过用 大量的 服务器 处理 流程 发现 行不通 过去 五年 内 都 实现 流程 管理 中央 化
+soa 环境 中 大型 主机 数据 复杂的 商务 流程 连接 ibm 计划 z 大型 主机 推出 websphere process server 整合 大型 主机 应用 服务
+ibm 公司 ibm 科技 倡仪 活动 下一代 大型 主机 开发者 提供 课件 产品 今年年底 前 ibm 公司 推出 db viper for z os websphere portal for z os tivoli federated identity manager for z os 产品 具体 价格 尚未 公布

@@ -1,0 +1,43 @@
+function processform form var xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if form c checked xf if xf form answer value eq 能力 较差 情绪 起伏 常 左右 应当 注意 时刻 培养 这方面 能力 if xf xf xf
+自评 eq
+eq 高 人 自信心 人际关系 工作 表现 婚姻生活 上 都 比较 令人满意的 成就 请 自评 eq 能力
+表情 不开朗 很少 展现 笑容 从不 偶尔
+经常
+不了解 生气 高兴 伤心 忌妒 从不 偶尔
+经常
+说不出 生气 高兴 伤心 忌妒 或事 从不 偶尔
+经常
+表达 情绪 方式 通常 骂人 忍耐 委曲 从不 偶尔
+经常
+情绪 起伏 很大 不易了解 从不 偶尔
+经常
+在意 别人 看法 生活 紧张 无法 轻松自在 从不 偶尔
+经常
+一次 想作 很多 事 显得 不专心 从不 偶尔
+经常
+做事 态度 脱拉 慢吞吞 被动 从不 偶尔
+经常
+事 不能 主动 负责 任地 完成 从不 偶尔
+经常
+问及 问题 时常 会 不知道 随便 不说话 顾左右而言他 从不 偶尔
+经常
+学校 家庭 既定 规则 不遵守 从不 偶尔
+经常
+已约 好 事 无法 守信用 完成 或会 草率 完成 从不 偶尔
+经常
+要求 很 高 达不到 标准 时会 哭 闹 生气 从不 偶尔
+经常
+期待 低 觉得 反正 作 不到 干脆 放弃 从不 偶尔
+经常
+担心 意见 不好 附和 同伴 意见 从不 偶尔
+经常
+等待 一下 能力 很 低 作 事 都 很 急 耐不住 性子 从不 偶尔
+经常
+人 合作 时 别人 不同意 己见 就要 骂人 逃避 从不 偶尔
+经常
+担心 犯错 不敢 担任 新 职务 nbsp 从不 偶尔
+经常
+同伴 意见 不同时 采取 退让 委曲 别人 生气 方式 解决 从不 偶尔
+经常
+担心 不会 放弃 参加 说 活动 无聊 低级 不愿 尝试 新 事物 经验 从不 偶尔
+经常

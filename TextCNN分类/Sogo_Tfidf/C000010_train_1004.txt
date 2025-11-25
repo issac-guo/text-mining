@@ -1,0 +1,7 @@
+enet 硅谷动力 消息 消息 周二 sun 微 系统 公司 表示 继续 整合 去年 亿美元 收购 storagetek 公司 技术 宣布 公司 企业 存储 管理 安全 数据 整体 战略
+sun 指出 身份 管理 虚拟 技术 安全 技术 整合 公司 未来 战略 四大 核心 公司 推出 新 产品 包括 sun storagetek nas appliance fibre channel serial ata storagetek virtual storage manager vsm
+身份 管理 产品 方面 sun 公司 整合 收购 waveset 公司 技术 应用 storagetek 企业 存储管理 软件 查询 监测 汇报 存储资源 使用 情况 麦克利 尼称 身份 管理 ilm 架构 中 最为 重要的 元素
+指出 互联网 广泛应用 博客 播客 视频 数据 大 大量 涌现 企业 面临 管理 数据 巨大 挑战 所有 都 数据 不是 存储
+世界 改变 正 互联网 时代 进入 参与 时代 届时 互联网 上 每个 人 都 发行者 都 编辑
+sun 还 推出 新 产品 managed operations for storage 帮助 企业 管理 数据 降低 存储管理 成本 降低 数据 损失 风险 sun 还 推出 information management maturity model im 平台 帮助 企业 检查 存在 ilm 战略 中 弱项
+今年 月 sun solaris 中 推出 新一代 存储 文件系统 zfs 实现 存储管理 自动 存储 增强 数据 整合

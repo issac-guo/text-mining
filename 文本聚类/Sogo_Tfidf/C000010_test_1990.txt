@@ -1,0 +1,13 @@
+作者 bessie
+微软公司 本周一 宣布 周二 起向 美国 英国 马来西亚 澳大利亚 新西兰 数百万 用户 发放 测试工具 检测 pc 使用 windows 操作系统 版本 是否 正当 授权
+下载安装 名为 windows genuine advantage notifications 工具 后 盗版 用户 开始菜单 上 登录 时 使用 操作系统 过程 中 看到 警告 提示 windows 版本 非 正版 请 注意 可能 已 盗版软件 侵害 微软 称 正版 用户 不会 看到 提示
+微软 windows genuine 项目 总监 david lazar 说 用户 选择 不下载 不安装 工具 当该 警示 使用 windows 操作系统 过程 中 跳出 时 用户 提示 上 点击 右键 中止
+lazar 提到 警告 提示 中 还 包含 网站 链接 网站 会 用户 建议 发现 windows 盗版 时 应该 做
+微软 本周 内 还 启动 类似 office genuine advantage 工具 检测 包含 excel access 在内 office 软件包 授权 是否 合法 工具 检测 七个 语言 版本 office 分别 巴西 葡萄牙语 捷克语 希腊语 韩语 简体中文 俄语 西班牙语
+一系列 努力 都 微软 反盗版 行动 一部分 windows genuine advantage wga 月 正式 发布
+去年 月 windows xp 用户 必须 验证 操作系统 授权 之后 才能 下载 微软 附加 软件 windows 防火墙 windows 媒体播放器 ie 都 未能 阻挡 电脑 黑客 寻找 避开 验证 种种 方式
+早前 微软 曾 用户 进行 授权 测试 附加 组件 下载 实现 这次 转变 桌面 警示 月 挪威 瑞典 pc 中 率先 实施 随之 今年 月 推广 捷克 丹麦 以色列 波兰 中国台湾 周二 行动 更 大 范围 内 执行
+wga 计划 不断 扩展 视为 微软 嵌入 windows vista 反盗版 功能 先行 微软 称 月 公布 vista 中 部分 操作系统 功能 只能 合法 授权 软件 中 运行
+lazar 称 这次 微软 不会 windows genuine advantage notifications 所有 windows 用户 发放 随机 选择 部分 用户 windows 自动更新 下载安装 工具 windows 自动更新 工具 经常 用于 windows 用户 更新 下载 安全补丁
+微软 宣称 至今 为止 超过 亿台 pc 都 加入 微软 wga 计划 七个 国家 用户 中有 ％ 都 表示 接受 windows genuine advantage notifications 工具 下载安装
+微软 还 强调 反盗版 检测工具 不会 妨碍 安全更新 系统 是否 接受 工具 检测 安全更新 照样 所有 windows 用户 有效 无论是 手动 下载方式 自动更新 方式

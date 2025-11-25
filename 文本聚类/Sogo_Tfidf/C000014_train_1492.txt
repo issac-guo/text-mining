@@ -1,0 +1,231 @@
+自动 滚动
+var thefloaters new floaters
+thefloaters play
+var formlist
+formlist formlist
+formlist formlist 自动 滚动
+thefloaters additem formdiv document body clientwidth formlist
+thefloaters play
+timescrollcentall
+setcookie sports centleft setcookie sports centright setcookie sports centtime 休息
+setcookie sports menleft
+setcookie sports menright
+搜狐 直播员 nba 季后赛 太阳 vs 湖人 敬请 留意
+搜狐 直播员 前瞻 太阳 手握 决战 主场优势 贝尔 解禁 严防 科比
+搜狐 直播员 禅师 无心 之语 激怒 贝尔 纳什 帮 队友 狂 贬 小飞侠
+搜狐 直播员 湖人 太阳 决战 第七场 命运 再次 科比 送上 pk 台
+搜狐 直播员 大家 好
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 大家 好 比赛 很快 就要
+搜狐 直播员 太阳队 首发 阵容 琼斯 马里昂 迪奥 贝尔 纳什
+搜狐 直播员 湖人队 首发 阵容 奥多姆 沃顿 布朗 科比 帕克
+搜狐 直播员 比赛
+搜狐 直播员 帕克 控球 慢慢 组织 一下
+搜狐 直播员 布朗 内线 强攻 跳投 不中 纳什 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 马里昂 中距离 跳投 得分 迪奥 助攻
+搜狐 直播员 沃顿 突破 跳投 不中 琼斯 得到 篮板
+搜狐 直播员 马里昂 跳投 未果 科比 得到 篮板
+搜狐 直播员 沃顿 上篮 不中 纳什 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 迪奥 上篮 不中 马里昂 补进 得分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 科比 右侧 跳投 回敬 分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 纳什 面对 奥多姆 上篮 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 布朗 上篮得分
+搜狐 直播员 布朗 防守 迪奥 犯规
+搜狐 直播员 琼斯 跳投 三分 不中 布朗 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 沃顿 扣篮 命中 布朗 妙 传
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 纳什 外围 送 出 一记 三分球 命中
+搜狐 直播员 布朗 传球 失误
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 纳什 突破 分球 迪奥 上篮 命中
+搜狐 直播员 帕克中 距离 跳投 不中 琼斯 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 纳什 控球 急停 跳投 命中
+搜狐 直播员 奥多姆 上篮 不中 马里昂 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 太阳队 快攻 琼斯 跳投 三分 命中
+搜狐 直播员 湖人队 请求 暂停 第一节
+搜狐 直播员 科比 篮板 纳什 篮板 助攻
+搜狐 直播员 比赛 继续
+搜狐 直播员 沃顿 右侧 传球 失误
+搜狐 直播员 纳什 突破 上篮 不中 布朗 得到 篮板
+搜狐 直播员 沃顿 外围 拿球 传球 布朗 跳投 不中
+搜狐 直播员 纳什 突破 分球 马里昂 接球 失误 湖人队 进攻
+搜狐 直播员 科比 右翼 跳投 三分 不中 帕克 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 奥多姆 面对 马里昂 上篮得分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 帕克断 球 成功 扣篮 得分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 迪奥 右侧 中距离 跳投 命中
+搜狐 直播员 帕克跳 投 三分 不中 马里昂 得到 篮板
+搜狐 直播员 纳什 突破 分球 马里昂 跳投 不中 科比 得到 篮板
+搜狐 直播员 科比 强行 突破 上篮 造成 贝尔 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 科比 走上 罚球线 两罚 一中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 托马斯 扣篮 命中 纳什 助攻
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 科比 转身 跳投 回敬 分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 巴博萨 突破 中距离 跳投 命中
+搜狐 直播员 奥多姆 跳投 三分 不中 托马斯 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 托马斯 上篮 回敬 分
+搜狐 直播员 科比 传球 打中 对方 脚 出界 太阳队 请求 暂停 第一节
+搜狐 直播员 科比 篮板 纳什 篮板 助攻
+搜狐 直播员 比赛 继续
+搜狐 直播员 科比 分球 帕克 奥多姆 底线 上篮 不中 马里昂 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 巴博萨 快攻 上篮 命中
+搜狐 直播员 科比 跳投 中距离 不中 巴博萨 得到 篮板
+搜狐 直播员 托马斯 左翼 跳投 三分 不中 沃顿 得到 篮板
+搜狐 直播员 布朗 勾手 未果 纳什 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 巴博萨 妙 传 马里昂 扣篮 命中
+搜狐 直播员 布朗 接应 科比 分球 上篮 造成 对方 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 布朗 走上 罚球线 两罚 两中
+搜狐 直播员 帕克 防守 纳什 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 贝尔 右侧 中距离 跳投 得分 纳什 助攻
+搜狐 直播员 布朗 勾手 不中
+搜狐 直播员 巴博萨 上篮 造成 乔治 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 巴博萨 两罚 两中
+搜狐 直播员 科比 右翼 突破 分球 帕克圈 顶 跳投 三分 不中 第一节 比赛 结束
+搜狐 直播员 科比 篮板 奥多姆 分
+纳什 篮板 助攻 马里昂 分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports menleft 第一节 分
+setcookie sports menright 第一节 分
+搜狐 直播员 第二节
+搜狐 直播员 湖人队 采取 全场 紧逼 战术
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 巴博萨 突破 上篮 命中
+搜狐 直播员 科比 突破 分球 乔治 跳投 三分 不中 巴博萨 得到 篮板
+搜狐 直播员 豪斯 中距离 跳投 未果 奥多姆 得到 篮板
+搜狐 直播员 马里昂 防守 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 库克 上篮 回敬 分
+搜狐 直播员 巴博萨 跳投 不中 科比 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 科比 上篮得分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 巴博萨 扣篮 回敬 分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 库克 上篮 不中 得到 篮板 再次 上篮得分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 巴博萨 上篮 再添 分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 科比 外围 跳投 三分 命中
+搜狐 直播员 豪斯 上篮 不中 沃顿 得到 篮板
+搜狐 直播员 库克 跳投 三分 不中 迪奥 得到 篮板
+搜狐 直播员 巴博萨 跳投 造成 奥多姆 犯规
+搜狐 直播员 官方 暂停 时间 第二节
+搜狐 直播员 科比 篮板 纳什 篮板 助攻
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 托马斯 技术犯规 科比 罚 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 巴博萨 走上 罚球线 三罚 全中
+搜狐 直播员 奥多姆 上篮 不中 马里昂 快攻 上篮 不中 奥多姆 控制 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 奥多姆 突破 上篮得分
+搜狐 直播员 贝尔 跳投 三分 不中 科比 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 库克 中距离 跳投 得分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 迪奥 突破 上篮得分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 科比 外围 送 出 一记 三分 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 纳什 中距离 回敬 分
+搜狐 直播员 科比 传球 失误
+搜狐 直播员 纳什 跳投 三分 不中 奥多姆 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 太阳队 非法 防守 犯规 科比 罚球 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 科比 右侧 再度 三分 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 贝尔 右翼 回敬 一记 三分球 命中 纳什 助攻
+搜狐 直播员 科比 进攻 犯规
+搜狐 直播员 太阳队 请求 暂停 第二节
+搜狐 直播员 科比 篮板 助攻 纳什 篮板 助攻
+搜狐 直播员 比赛 继续
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 托马斯 扣篮 命中
+搜狐 直播员 科比 跳投 不中 托马斯 得到 篮板
+搜狐 直播员 沃顿 断球 成功 巴博萨 失误
+搜狐 直播员 科比 右翼 跳投 三分 不中 巴博萨 得到 篮板
+搜狐 直播员 纳什 上篮 不中 乌贾基 茨 得到 篮板
+搜狐 直播员 帕克 进攻 犯规
+搜狐 直播员 迪奥 转身 跳投 不中 布朗 得到 篮板
+搜狐 直播员 布朗 篮下 跳投 造成 托马斯 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 布朗 两罚 两中
+搜狐 直播员 纳什 跳投 三分 不中 沃顿 得到 篮板
+搜狐 直播员 帕克 左翼 跳投 三分 不中 马里昂 得到 篮板
+搜狐 直播员 纳什 突破 帕克断 球
+搜狐 直播员 奥多姆 三分球 不中
+搜狐 直播员 贝尔 左翼 跳投 三分 未果 布朗 得到 篮板
+搜狐 直播员 湖人队 请求 暂停 第二节
+搜狐 直播员 科比 篮板 助攻 纳什 篮板 助攻
+搜狐 直播员 比赛 继续
+搜狐 直播员 马里昂 防守 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 科比 中距离 跳投 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 迪奥 突破 分球 马里昂 上篮得分
+搜狐 直播员 沃顿 跳投 不中 纳什 得到 篮板
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 托马斯 中距离 跳投 得分 马里昂 助攻
+搜狐 直播员 科比 跳投 不中 纳什 得到 篮板
+搜狐 直播员 迪奥 上篮 造成 沃顿 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 迪奥 走上 罚球线 两罚 两中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 帕克 上篮 回敬 分
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 迪奥 面对 布朗 中距离 跳投 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 科比 跳投 三分 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 迪奥 中距离 跳投 得分 托马斯 助攻
+搜狐 直播员 上半场 比赛 结束

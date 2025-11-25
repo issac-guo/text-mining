@@ -1,0 +1,88 @@
+nbsp nbsp nbsp
+阿贝尔 发现 比如说 椭圆函数 椭圆 积分 发现 讲 起来 很 困难 想 成果 基本 要点 阐述 明白 准确 需要 定义 概念 实在太 下面 只 概略 讲 讲 阿贝尔 证明 高于 四次 代数方程 根式 求解 不可能性 发现
+nbsp nbsp nbsp
+设 给定 高于 四次 代数方程 nbsp nbsp nbsp
+a xn a xn an
+n gt nbsp nbsp nbsp nbsp nbsp nbsp nbsp nbsp nbsp
+nbsp nbsp nbsp 世纪 著名 德国 数学家 高斯 指出 方程 n
+个根 根 可能 实数 根 可能 复数 根 可能 相同 可能 不同 nbsp nbsp nbsp
+假定 方程 根是 不相同 应该 认为 方程 系数 任意的 nbsp nbsp nbsp 具有 下面 性质 数集 p
+称为 域 nbsp nbsp nbsp a ∈ p b ∈ p a b ∈ p ab ∈ p nbsp nbsp nbsp
+a ∈ p a ∈ p a ∈ p a ≠ 时 nbsp nbsp nbsp
+设 p 域 算 域 中 所有 数 平方根 所有 根 归入 域 扩充 集合 中 顺次 利用 加 减 去掉 除以
+运算 得到 所有 数 同样 归入 域 nbsp nbsp nbsp 所得 新 域 称为 域 p
+根式 扩充 域 同理 取 立方根 根式 四次 方根 根式 得到 根式 扩充 域
+nbsp nbsp nbsp
+研究 方程 系数 属于 域 p 假定 方程 根式 表示 根 意味着 根 属于 由域 p
+得到 根式 扩充 域 序列 中 域 序列 中 后面 扩充 域 前 扩充 域 得到 研究 域会 发现 近世 代数 中 诸如 群 群 正规 子群 商群 很 重要的 概念 联系
+nbsp nbsp nbsp
+设有 任意 性质 元素 a b c
+构成 集合 ω 元素 一定 顺序 选取 一对 元素 a b 相对 应 元素 称为 元素 a b 积 记为 ab 情况 下 ab ≠ ba nbsp
+nbsp nbsp nbsp 当且 仅 以下 四个 条件 成立 集合 ω 称为 群 nbsp nbsp nbsp
+集合 ω 两个 元素 积 属于 集合 ab c ∈ ω
+nbsp nbsp nbsp
+满足 结合律 ab c a bc
+nbsp nbsp nbsp 群 单位 元素 元素 e 集合 中 元素 集合 中 元素 a
+满足 等式 ae a nbsp
+元素 a ∈ ω 存在 元素 a ∈ ω 逆 元素 满足 aa e
+nbsp nbsp nbsp
+群 元素 a b 满足 等式 ab ba 群 称为 交换 群 阿贝尔 群 nbsp nbsp nbsp
+群 元素 中 一部分 具有 上述 乘法 运算 群 一部分 称为 该群 子群 nbsp nbsp nbsp
+单独 元素 所有 次 幂 构成 群 称为 循环群 nbsp nbsp nbsp 设 g 群 h 子群
+设 g g
+中 确定 元素 h 子群 h 中 任意 元素 所有 形如 gh 元素 集合 称为 子群 h 左 陪集 记为 gh g 确定 h
+遍布整个 子集 同理 得到 右 陪集 hg 形如 hg 元素 集合
+情况 下 左 陪集 右 陪集 不相同 gh ≠ hg 元素 g
+满足 gh hg 一般来说 gh ≠ hg 子群 h 称为 群 g 正规 子群 nbsp nbsp nbsp
+两个 陪集 相乘 所有 元素 相乘 得到 乘集 群 所有 公理 都 已 实现 正规 子群 本身 群 单位 元素 作用
+所得 新 群 元素 陪集 新群 称为 群 g
+正规 子群 h 商群 记为 g h nbsp nbsp nbsp
+容易 理解 域 群 域 内数 乘法 群 乘法 运算 域 根式 扩充 域 群
+域 元素 中 应当 去掉
+nbsp nbsp nbsp 代数方程 根式 解 存在 根式 扩充 域 序列 存在 子群 序列 序列 从群 g
+最后 根式 扩充 域 以群 单位 元素 域 p 作 结束 nbsp nbsp nbsp
+g h h nbsp nbsp nbsp 现在 引入 重要的 伽罗华群 概念
+设有 域 p
+根式 扩充 域 k 研究 域 k 所有 可能 自同构 即域 元素 同一个 域 内 元素 映射 两个 元素 转变 两个 元素 积 转变 为积
+域 p
+内 元素 都 转变 元素 自同构 称为 域 p 自同构 所有 自同构 集合 群 称为 域 k 域 p 加罗华 群 记为 g k p
+nbsp nbsp nbsp
+加罗华 群 根式 可解 方程 根 转变 同一个 方程 根 方程 根 不相同 方程 系数 任意的 n
+个根 组成 集合 变为 同一个 集合 变换 称为 置换 根 看作 编有 号码 置换 记 nbsp nbsp nbsp
+n
+i
+i
+in
+nbsp nbsp nbsp
+i i in 自然数 n 一般来说 序列 n
+元素 全部 置换 构成 集合 群 称为 对称 群 群中 元素 n
+nbsp nbsp nbsp 设有 域 p
+根式 扩充 域 nbsp nbsp nbsp
+p l l li li ls k
+nbsp nbsp nbsp nbsp nbsp nbsp nbsp nbsp nbsp
+符号 表示 包含 意思 就是指 域 后面 域 子域 域前 域 根式 扩充 域
+nbsp nbsp nbsp
+取 子域 加罗华 群 nbsp nbsp nbsp
+hi g k li 下面 子群 序列 对应 子域 序列 nbsp nbsp nbsp
+e hs hihi h h g k p
+nbsp nbsp nbsp nbsp nbsp nbsp
+群 都 后 群 子群 子群 后 群 正规 子群 商群 hi hi
+循环群 nbsp nbsp nbsp
+序列 存在 群 g k p 可解 s 时 序列 才 可能 存在 群 g k p 称为 单一 不可 解
+nbsp nbsp nbsp
+代数方程 根式 可解 对应 加罗华 群是 可解 加罗华 群是 可解 群 代数方程 根式 解 出
+nbsp nbsp nbsp
+证明 根式 解 代数方程 不可能性 确认 方程 对应 加罗华 群 不可 解 够了 方程 一般方程 系数 任意的 取由 n
+元素 构成 相适应 置换群 代替 加罗华 群 n 方程 次数 nbsp nbsp nbsp n ≥ 置换群 不可 解
+次 以上 代数方程 根式 不可 解 nbsp nbsp nbsp n ≤ 置换群 都 可解 不高于
+次 代数方程 根式 可解 众所周知 长期 寻找 解 已经 找到
+求 出 解 方法 拉格朗 日 预 解法 不写 nbsp nbsp nbsp
+定理 阿贝尔 证明 出来 当时 岁 论证 要点 刚才 介绍 以后 一段时间 已经 创立 加罗华 理论 所有 补充 都 不同
+阿贝尔 思想 证明 高于 四次 方程 来说 方程 系数 利用 加 减 开方 运算 构成 表达式 代替 方程 未知数 使 方程 成为 恒等式 不可能的 nbsp nbsp nbsp
+阿贝尔 论断 加罗华 理论 固有 普遍性 没有 区别 加罗华 理论 普遍性 能够 重复 阿贝尔 成果 前进 阿贝尔 远
+一定 意义 上 说 阿贝尔 定理 加罗华 理论 研究 中 附带 成果 加罗华 理论 使 可能 证明 出用 根式 解 高于 四次 代数方程 不可解性 指出 特殊 方程 解性
+nbsp nbsp nbsp
+是否 说 加罗华 理论 创立 还 不是 数学 最后 结论 理论 引出 问题 现代 数学家 正在 研究 解决 问题
+nbsp
+nbsp
+来源 业 馀 数学 天地

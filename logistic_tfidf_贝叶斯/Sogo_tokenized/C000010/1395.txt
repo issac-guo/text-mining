@@ -1,0 +1,18 @@
+受 销售 业绩 下滑 市场份额 对手 amd 流失 刺激 intel 公司 计划 大幅 削减 成本 加快 产品 发布 确保 渠道 合作 商 供货 充沛
+intel 公司 ceo paul otellini 周四 intel 分析 日上 作 相关 演讲 冷静 分析 intel 过去 一年 中 种种 失误 承认 intel 服务器 产品 路线图 薄弱 执行 力度 效果 不佳
+otellini 与会 分析家 说 intel 公司 业务 现状 前景 都 十分 清醒 客观 认识 正在 看到 问题 采取行动
+intel 采取 行动 包括 预算 开支 削减 亿美元 还要 公司 整个 部门 结构 做 一次 彻底 评估 计划 otellini 对此 很 有信心
+技术 方面 intel 计划 加紧 双核 处理器 nm 制造 工艺 转变
+intel 打算 量产 broadwater 芯片组 采用 新 制造 方法 确保 渠道 供货 intel 还要 今年 夏季 即将 面市 woodcrest conroe merom 处理器 策划 一场 精彩 亮相 oem 厂商 白盒 渠道 上 灰色 市场 存货 足够 一到 两周 销售
+计划 要求 intel 必须 今年 六月 供应 woodcrest 服务器 处理器 今年 七月 八月 分别 供应 conroe 台式机处理器 merom 笔记本 处理器 otellini 称 确保 三种 处理器 性能 显着 增强 比例 分别 ％ ％ ％
+otellini 说 intel 服务器 性能 期望值 最高的 这一 市场 intel 最 急需 涉及 intel 地位 问题 最 关键 市场
+从长远看 otellini 称 intel 整合 最新 硅 技术 微 架构 技术 适应 nm 工艺 转变 intel 计划 推出 下一代 微 架构 代号 nehalem
+工艺 上 nm 进军 intel 预计 会 发布 新 微 架构 代号 gesher
+otellini 还 提到 intel 正在 关注 低成本 产品 包括 专 教育 事业 做 贡献 美元 低价 笔记本电脑 这种 产品 面市 intel 公司 高级 副总裁 anand chandrasekher 称 第三季度 末 以来 intel 渠道 方面 举步维艰
+产品 供货 成 渠道 中 一大 难题
+提到 直至 去年 年底 缺货 状况 chandrasekher 说 渠道 intel 主板 依赖性 都 很 强 今年 一季度 二季度 缺货 情况 会 得到 迅速 改善
+chandrasekher 说 intel 服务器 市场 欠佳 表现 归因于 公司 之前 轻视 失去 服务器 市场 份额 是因为 产品 路线图 不够 准确 没有 迎合 市场 需求 竞争对手 产品 丝 毫不逊色
+其实 过去 两三年 中 业界 称 amd opteron 服务器 处理器 已经 媲美 intel xeon 平台 有所 超越 去年 amd 加大力度 增加 市场份额 intel 只能 失去
+chandrasekher 认为 改善 供货 状况 拟定 新 产品 路线图 基础 上 intel 今年 下半年 夺回 失地
+intel 分析 日上 otellini 还 提到 intel 已 组建 人 开发 队伍 致力于 研发 相关 技术 支持 手持 设备 完全 实现 pc 性能 第一台 设备 预期 十年 内 面市 这种 设备 随身携带 电池 供应 一整天 具备 pc 完全 性能 兼容 web 电子 消费品 价格水平 定价
+otellini 最后 说 intel 身上 大家 看到 技术 产品 一如既往 追求

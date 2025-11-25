@@ -1,0 +1,14 @@
+cnet 科技 资讯网 国际 报道 palm os 最后 一次 升级 已经 二年 前 事儿 新版 palm os 至少 还 需要 一年 时间 才能 问世 主要 手机 应用软件 开发商 开发新 多媒体 应用软件 时 都 目光 转向 平台
+开发 手机 手持机 应用软件 时 windows mobile symbian 成 主要 软件 开发商 操作系统 选择 数以千计 忠实的 软件 开发人员 palm os 开发 应用软件 sling media google tivo 公司 已经 暂时中止 palm os 选择 目光 转向 windows 基于 java 应用
+idc 称 美国 智能手机 市场 上 palm os 份额 windows mobile 智能手机 市场份额 约 windows mobile 全球 智能手机 市场 上 份额 palm os 数字
+creative strategies 分析 师提姆 说 palm os 没有 针对 视频 多媒体 进行 优化 很 忠实的 粉丝 认为 windows mobile 多媒体 支持 足以 诱惑 传统 palm 用户 倒戈 说法 还 为时过早 palm 平台 必须 提供 多媒体 更好 支持 会 大批 用户 流失
+palmsource 依赖 第三方 实现 多媒体 功能 开放 商 放弃 因素 palm os 还 没有 能够 跟上 市场竞争 步伐
+verizon ev do 网络 上 运行 智能手机 无线 手持机 都 运行 windows mobile symbian 操作系统 称雄 欧洲
+要求 使用 宽带 连接 java 支持 新 应用软件 通常 不会 出现 palm 设备 上 公司 支持 palm 却 平台 上 推出 应用软件
+sling media 手机 上 推出 slingbox 应用软件 时 选择 windows mobile palm os 不能 满足 应用软件 要求 google 开发 手机 版 google maps 时 选择 java 服务 能够 尽可能 设备 上 运行
+palm os 中 却 没有 java 虚拟机 想要 运行 java 应用软件 用户 必须 下载 安装 ibm websphere everyplace micro environment 安装 过程 普通用户 一定 困难 稳定性 远不如 java 虚拟机
+独立 以来 palmsource 日子 不太好 多种 原因 智能手机 产品 palm os cobalt 没有 找到 一家 客户
+palmsource 负责 开发商 营销 高级 主管 拉里 说 依靠 合作伙伴 支持 多媒体 应用软件 意味着 palm os 本身 不支持 内容 提供商 要求 数字 版权 管理 技术
+palm os 开发 未来 palm 软件 开发商 都 等待 access 推出 第一款 产品 access 收购 palmsource 宣布 明年 palm os 移植 linux 内核 上
+palmsource 负责 业务 开发 副总裁 阿尔伯特 说 access linux platform alp 更 象是 一款 主流 操作系统 功能 消费者 多媒体 粉丝 都 很 有吸引力
+access 今年 晚些时候 发布 一款 alp 软件开发 工具包 alp 最早 明年初 才 会 应用 产品 中

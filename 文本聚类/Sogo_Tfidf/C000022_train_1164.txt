@@ -1,0 +1,89 @@
+cur
+font size px color ff font family 宋体
+wtm
+font size px color ffffff font family 宋体
+chn
+font size px font family 宋体
+bhn
+font weight bold font size px font family 宋体
+hdr
+font weight bold font size px font family 宋体
+itm
+font size px font family 宋体
+eng
+font size px font family arial helvetica 宋体
+line
+font size px line height font family 宋体 arial narrow times new roman
+nine
+font size px color line height font family 宋体 arial narrow times new roman
+title
+font weight bold font size px color cc font family 宋体 arial narrow times new roman
+tnocolor
+font weight bold font size px font family 宋体 arial narrow times new roman
+head
+font weight bold font size px color font family 宋体 arial narrow times new roman
+style
+color cc
+font weight bold
+style color ff
+style color ff
+style color ff cc
+function processform form var xf var flag var h new array for i i xf xf xf
+ui top
+font size px color line height px
+ui top a link
+color text decoration none
+ui top a visited
+color text decoration none
+ui top a hover
+color text decoration underline
+function processform form var xf xf hc hc hc hc hc hc hc hc hc hc hc hc xf hc hc hc hc hc hc hc hc hc hc hc hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc xf hc hc hc hc hc hc xf hc hc hc hc hc hc 	 	 form answer value 经营 取向 分为 xf 分 社交 取向 分为 xf 分
+职业 兴趣测验 是否 乐于 从事 人 打交道 工作
+测试 旨在 帮助 选择 更 喜欢的 更 适合 职业 使 找到 满意的 工作 测验 题目 都 给出 一种 活动 一种 技能 一种 职业 请 情况 选择
+策划 企业 活动 非常 不喜欢
+稍 不喜欢 无所谓
+稍 喜欢 非常 喜欢
+参加 联谊 活动 非常 不喜欢
+稍 不喜欢 无所谓
+稍 喜欢 非常 喜欢
+领导 促销 活动 非常 不喜欢
+稍 不喜欢 无所谓
+稍 喜欢 非常 喜欢
+调节 邻里纠纷 非常 不喜欢
+稍 不喜欢 无所谓
+稍 喜欢 非常 喜欢
+销售 经理 非常 不喜欢
+稍 不喜欢 无所谓
+稍 喜欢 非常 喜欢
+公益事业 做 义务 宣传 非常 不喜欢
+稍 不喜欢 无所谓
+稍 喜欢 非常 喜欢
+企业 经营 顾问 非常 不喜欢
+稍 不喜欢 无所谓
+稍 喜欢 非常 喜欢
+教师 非常 不喜欢
+稍 不喜欢 无所谓
+稍 喜欢 非常 喜欢
+投资商 非常 不喜欢
+稍 不喜欢 无所谓
+稍 喜欢 非常 喜欢
+做 职业咨询 顾问 非常 不喜欢
+稍 不喜欢
+无所谓 稍 喜欢
+非常 喜欢
+市场行情 策划 非常 不喜欢
+稍 不喜欢 无所谓
+稍 喜欢
+非常 喜欢
+安慰 别人 非常 不喜欢
+稍 不喜欢 无所谓
+稍 喜欢
+非常 喜欢
+说明
+经营 取向 分为 低 分为 中等 分为 高 社交 取向 分为 低 分为 中等 分为 高 分数 越高 表明 越 喜欢 类型 工作
+以上 问题 测试 经营 取向 社交 取向 两种 类型 职业 兴趣
+经营 取向 个体 喜欢 诸如 推销 服务 管理 类型 工作 这种 取向 类型 人 往往 具有 领导 才能 口才 金钱 权力 感兴趣 喜欢 影响 控制 别人
+这种 人 喜欢 同人 观念 不是 事务 打交道 热爱 交际 冒险 精力充沛 乐观 和蔼 细心 抱负 心强
+`
+社交 取向 个体 喜欢 社会交往 性 工作 教师 咨询 顾问 护士 类人 通常 喜欢 周围 别人 存在 别人 事 很 兴趣 乐于 帮助 别人 解决 难题
+这种 人 喜欢 人 不是 事务 打交道 助人为乐 有责任心 热情 善于 合作 富于 理想 友好 善良 慷慨 耐心

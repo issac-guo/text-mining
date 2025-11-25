@@ -1,0 +1,489 @@
+选择题 每题 分 共 分
+以下 属于 物理层 设备 a
+a 中继器
+b 以太网交换机
+c 桥
+d 网关
+以太网 中 b 地址 区分 不同 设备
+a llc 地址
+b mac 地址
+c ip 地址
+d ipx 地址
+以下 传输层 协议 cd
+a ip
+b icmp
+c udp
+d spx
+以下 mac 地址 描述 正确的 bc
+a 位 进制 数 组成
+b 位 进制 数 组成
+c 前 位 进制 ieee 负责 分配
+d 后 位 进制 ieee 负责 分配
+以下 属于 数据 链路层 功能 cd
+a 定义数据 传输速率
+b 定义 物理地址
+c 描述 网络拓扑 结构
+d 流控制
+ieee u 标准 指 b
+a 以太网
+b 快速 以太网
+c 令牌环 网
+d fddi 网
+两 计算机 双绞线 直接 连接 正确的 线序 c
+a
+b
+c
+d 两 计算机 不能 双绞线 直接 连接
+v v 规程 中 控制 信号 rts 表示 d
+a 数据终端 准备 好
+b 数据 准备 好
+c 数据 载体 检测
+d 请求 发送
+e 清除 发送
+路由器 网络 互连 设备 必须 具备 以下 特点 abe
+a 至少 支持 两个 网络接口
+b 协议 至少 实现 网络层
+c 至少 支持 两种 以上 子网 协议
+d 至少 具备 备份 口
+e 具有 存储 转发 寻径 功能
+f 一组 路由 协议
+g 必须 高 协议 处理 能力
+路由器 作用 abdg
+a 异种 网络 互连
+b 子网 间 速率 适配
+c 连接 局域网 内 两台 以上 计算机
+d 隔离 网络 防止网络 风暴 指定 访问 规则 防火墙
+e 子网 协议 转换
+f 加快 网络 报文 传递 速度
+g 路由 寻径 路由表 建立 刷新 查找
+h 报文 分片 重组
+调用 上 一条 历史 命令 快捷键 a
+a ctrl p
+b ctrl o
+c alt p
+d alt o
+交换机 工作 osi 七层 一层 b
+a 一层
+b 二层
+c 三层
+d 三层 以上
+以下 csma cd 描述 正确的 a d
+a 数据 发送 前 网络 是否 空闲 进行 检测
+b 数据 发送 时 网络 是否 空闲 进行 检测
+c 数据 发送 时 发送数据 进行 冲突检测
+d 发生 碰撞 后 mac 地址 小 主机 拥有 发送 优先权
+以下 store and forward 描述 正确的 ce
+a 收到 数据 后 不进行 处理 立即 发送
+b 收到 数据 帧 头 后 检测 目标 mac 地址 立即 发送
+c 收到 整个 数据 后 进行 crc 校验 确认 数据 正确性 后 再 发送
+d 发送 延时 小
+e 发送 延时 较大
+以下 交换机 工作 方式 描述 正确的 abd
+a 使用 半双工 方式 工作
+b 使用 全 双工方式 工作
+c 使用 全 双工方式 工作 时要 进行 回路 冲突检测
+d 使用 半双工 方式 工作 时要 进行 回路 冲突检测
+vlan 主要 作用 acd
+a 保证 网络安全
+b 抑制 广播 风暴
+c 简化 网络管理
+d 提高 网络 设计 灵活性
+交换机 中 用户 权限 分为 几个 级别 d
+a
+b
+c
+d
+路由器 配置 过程 中 查询 s 开头 所有 命令 方法 b
+a 直接 使用
+b s
+c s
+d dir s
+第一次 配置 路由器 时 使用 方法 a
+a 使用 con 口 本地 配置
+b 使用 con 口 远程 配置
+c 使用 aux 口 远程 配置
+d 使用 telnet 远程 配置
+何种 状态 下 路由器 改名 b
+a 普通 模式
+b 超级 模式
+c 全局 模式
+d 接口 模式
+公司 申请 c 类 ip 地址 连接 子公司 最大 子公司 台 计算机 每个 子公司 网段 中 子网掩码 应设 d
+a
+b
+c
+d
+mask 属于 同一 网段 主机 ip 地址 bc
+a
+b
+c
+d
+arp 协议 作用 d
+a 端口号 映射 ip 地址
+b 连接 ip 层 tcp 层
+c 广播 ip 地址
+d ip 地址映射 第二层 地址
+路由器 接收 ip 报文 ttl 值 等于 时 采取 策略 c
+a 丢掉 分组
+b 分组 分片
+c 转发 分组
+d 以上 答案 均 不对
+netware 网络 中 客户 需要 访问 类型 服务器时 发送 b 广播 报文 寻找 服务器
+a rip
+b sap
+c gns
+d arp
+ipx 地址 网络地址 a 字节
+a
+b
+c
+d
+帧中继 描述 正确的 a
+a 使用 具有 本地 意义 dlci 描述 pvc
+b 使用 具有 全局 意义 dlci 描述 pvc
+c 使用 具有 本地 意义 dlci 描述 svc
+d 使用 具有 全局 意义 dlci 描述 svc
+inverse arp 描述 正确的 c
+a 广播 方式 解析 对端 网络地址
+b 多播 方式 解析 对端 网络地址
+c lmi 信令 解析 对端 网络地址
+d 广播 方式 解析 对端 dlci
+下列 pap 协议 描述 正确的 ac
+a 使用 两步 握手 方式 完成 验证
+b 使用 三步 握手 方式 完成 验证
+c 使用 明文 密码 进行 验证
+d 使用 加密 密码 进行 验证
+x 帧中继 对比 描述 正确的 ac
+a x 面向 连接 协议 传输 正确性 稳定性 高于 帧中继
+b x 具有 两层 结构 帧中继 简单
+c x ip 传输 效率 低于 帧中继
+d x 提供 帧中继 更 服务
+x 使用 映射 作用 c
+a 映射 本地 ip 端 端口 值 路由器 发送数据 时 确认 发送 端口
+b 映射 本地 ip 本地 端口 值 路由器 发送数据 时 确认 发送 端口
+c 映射 对端 ip 本地 端口 值 x 交换 网络 查找 数据 发送 路径
+d 映射 对端 ip 端 端口 值 x 交换 网络 查找 数据 发送 路径
+路由 协议 衡量 路由 好坏 标准 c
+a 路由
+b 路由器 优先级
+c 路由 权
+d 包转发 率
+以下 基于 链路 状态 算法 动态 路由 协议 d
+a rip
+b icmp
+c igrp
+d ospf
+三种 路由 协议 rip ospf igrp 得到 一条 到达 目标 网络 华为 路由器 默认 情况 下 网络 最终 选 选定 b 路由 最优 路由
+a rip
+b ospf
+c igrp
+d 静态 路由
+路由 环 问题 会 引起 abd
+a 循环 路由器
+b 慢 收敛
+c 路由器 重起
+d 路由 不一致
+ospf 协议 适用 基于 ip c
+a 大型 网络
+b 中小型 网络
+c 更 大规模 网络
+d isp isp 之间
+rip 中 metric 等于 e 不可 达
+a
+b
+c
+d
+e
+isdn bri 描述 正确的 ad
+a b d
+b b d
+c 使用 同轴电缆 物理 传输 介质
+d 使用 普通 电话线 物理 传输 介质
+设置 话机 模拟 入 呼叫 时 需要 检查 被叫 号码 或子 地址 命令 ab
+a isdn pots answer
+b isdn pots answer
+c isdn answer
+d isdn answer
+使能 ddr 命令 b
+a access list
+b dialer in band
+c dialer group
+d dialer list
+访问控制 列表 配置 中 操作符 gt portnumber 表示 控制 b
+a 端口号 小于 数字 服务
+b 端口号 大于 数字 服务
+c 端口号 等于 数字 服务
+d 端口号 不等于 数字 服务
+某台 路由器 上 配置 如下 一条 访问 列表
+access list deny
+access list permit
+表示 c
+a 只 禁止 源地址 网段 所有 访问
+b 只 允许 目的 地址 网段 所有 访问
+c 检查 源 ip 地址 禁止 大 网段 主机 允许 小 网段 上 主机
+d 检查 目的 ip 地址 禁止 大 网段 主机 允许 小 网段 主机
+单位 路由器 防火墙 作 如下 配置
+firewall enable
+access list normal permit ip
+access list normal deny tcp gt
+access list normal deny ip any any
+端口配置 如下
+interface serial
+enable
+ip address
+encapsulation ppp
+ip access group out
+interface ethernet
+ip address
+内部 局域网 主机 均 网段 以下 说法 正确的 本题 假设 网络 均 没有 使用 防火墙 ac
+a 外部 主机 ping 通 内部 主机
+b 内部 主机 任意 访问 外部 网络资源
+c 外部 网段 主机 内部网 主机 建立 tcp 连接
+d 外部 网段 主机 不可以 内部网 主机 建立 tcp 连接
+e 内部 任意 主机 都 外部 任意 主机 建立 tcp 连接
+f 内部 任意 主机 只 外部 网段 主机 建立 tcp 连接
+rip 协议 适用 基于 ip b
+a 大型 网络
+b 中小型 网络
+c 更 大规模 网络
+d isp isp 之间
+以下 协议 中 面向 连接 协议 ad
+a x
+b ethernet
+c ip
+d frame relay
+路由器 a 配置 如下
+quidway show run
+current configuration
+user huawei service type ppp password quidway
+interface ethernet
+ip address
+interface serial
+encapsulation ppp
+ppp authentication chap
+ppp chap host huawei
+ip address
+interface serial
+encapsulation ppp
+interface serial
+flowcontrol normal
+async mode dedicated
+encapsulation ppp
+exit
+ip route preference
+end
+路由器 b 配置 如下
+quidway show run
+current configuration
+user hw service type ppp password quidway
+interface ethernet
+ip address
+interface serial
+clock select dteclk
+encapsulation ppp
+ppp chap host huawei
+ip address
+interface serial
+encapsulation ppp
+interface serial
+flowcontrol normal
+async mode dedicated
+encapsulation ppp
+exit
+ip route preference
+end
+发现 两端 路由器 不能 ping 同对端 以太网 端口 下述 说法 正确的 bcd
+a a 验证 配置 错误
+b b 验证 配置 错误
+c a 验证 方 路由 配置 错误
+d b 验证 方 路由 配置 错误
+路由器 a 配置 如下
+quidway show run
+now create configuration
+current configuration
+interface ethernet
+ip address
+interface serial
+clock select dteclk
+encapsulation x dte ietf
+x address
+x map ip
+ip address
+interface serial
+encapsulation ppp
+interface serial
+flowcontrol normal
+async mode dedicated
+encapsulation ppp
+exit
+router rip
+end
+路由器 b 配置 如下
+quidway show run
+now create configuration
+current configuration
+interface ethernet
+ip address
+interface serial
+encapsulation x dce ietf
+x address
+x map ip
+ip address
+interface serial
+encapsulation ppp
+interface serial
+flowcontrol normal
+async mode dedicated
+encapsulation ppp
+exit
+router rip
+end
+如下 说法 正确的 a
+a 两端 广域网 联通 局域网 不可以 连通
+b 两端 广域网 不可以 连通 局域网 连通
+c 广域网 局域网 都 连通
+d 广域网 局域网 都 不能 连通
+路由器 a 配置
+quidway show run
+now create configuration
+current configuration
+frame relay switching
+interface ethernet
+ip address
+ip rip version mcast
+interface serial
+clock select dteclk
+encapsulation frame relay
+frame relay intf type dce
+frame relay interface dlci
+ip address
+ip rip version mcast
+interface serial
+encapsulation ppp
+interface serial
+flowcontrol normal
+async mode dedicated
+encapsulation ppp
+exit
+router rip
+no auto summary
+neighbor
+end
+路由器 b 配置
+quidway show run
+now create configuration
+current configuration
+interface ethernet
+ip address
+ip rip version mcast
+interface serial
+encapsulation frame relay
+ip address
+ip rip version mcast
+interface serial
+encapsulation ppp
+interface serial
+flowcontrol normal
+async mode dedicated
+encapsulation ppp
+exit
+router rip
+no auto summary
+neighbor
+end
+如下 说法 正确的 c
+a 两端 广域网 联通 局域网 不可以 连通
+b 两端 广域网 不可以 连通 局域网 连通
+c 广域网 局域网 都 连通
+d 广域网 局域网 都 不能 连通
+路由器 a 配置 如下
+quidway show run
+now create configuration
+current configuration
+interface ethernet
+ip address
+ip ospf enable area
+interface serial
+clock select dteclk
+encapsulation ppp
+ip address
+ip ospf enable area
+interface serial
+encapsulation ppp
+interface serial
+flowcontrol normal
+async mode dedicated
+encapsulation ppp
+exit
+router ospf enable
+end
+路由器 b 配置 如下
+quidway show run
+now create configuration
+current configuration
+interface ethernet
+ip address
+ip ospf enable area
+interface serial
+encapsulation ppp
+ip address
+ip ospf enable area
+interface serial
+encapsulation ppp
+interface serial
+flowcontrol normal
+async mode dedicated
+encapsulation ppp
+exit
+router ospf enable
+end
+如下 说法 正确的 a
+a 两端 广域网 联通 局域网 不可以 连通
+b 两端 广域网 不可以 连通 局域网 连通
+c 广域网 局域网 都 连通
+d 广域网 局域网 都 不能 连通
+路由器 a 配置 如下
+quidway show run
+now create configuration
+current configuration
+interface ethernet
+ip address
+interface serial
+encapsulation ppp
+backup interface serial
+ip address
+interface serial
+encapsulation ppp
+ip address
+interface serial
+flowcontrol normal
+async mode dedicated
+encapsulation ppp
+exit
+router rip
+end
+路由器 b 配置 如下
+quidway show run
+now create configuration
+current configuration
+interface ethernet
+ip address
+interface serial
+encapsulation ppp
+backup interface serial
+ip address
+interface serial
+encapsulation ppp
+ip address
+interface serial
+flowcontrol normal
+async mode dedicated
+encapsulation ppp
+exit
+router rip
+end
+下述 说法 正确的 bcd
+a 备份 功能 正常 使用
+b 备份 功能 不能 正常 使用
+c 两端 正常 互联
+d 两端 不能 正常 互联

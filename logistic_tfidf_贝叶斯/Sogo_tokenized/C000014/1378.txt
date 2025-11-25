@@ -1,0 +1,469 @@
+nbsp 胜平负 a 期
+玩法 名
+胜平负 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+fc 东京 大 nbsp 宫
+nbsp nbsp nbsp nbsp
+场
+横 nbsp 滨 千 nbsp 叶
+nbsp nbsp nbsp nbsp
+场
+磐 nbsp 田 名古屋
+nbsp nbsp nbsp nbsp
+场
+大 nbsp 分 京 nbsp 都
+nbsp nbsp nbsp nbsp
+场
+广 nbsp 岛 福 nbsp 冈
+nbsp nbsp nbsp nbsp
+场
+新 nbsp 泻 清 nbsp 水
+nbsp nbsp nbsp nbsp
+场
+飞 nbsp 脚 甲 nbsp 府
+nbsp nbsp nbsp nbsp
+净 销售额
+应派 奖金
+胜平负 b
+期
+玩法 名
+胜平负 b
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+比勒菲 杜伊斯
+nbsp nbsp nbsp nbsp
+场
+美因兹 沙尔克
+nbsp nbsp nbsp nbsp
+场
+赫 nbsp 塔 汉 nbsp 堡
+nbsp nbsp nbsp nbsp
+场
+斯图加 沃尔夫
+nbsp nbsp nbsp nbsp
+场
+勒 nbsp 沃 纽伦堡
+nbsp nbsp nbsp nbsp
+场
+凯 泽斯 拜 nbsp 仁
+nbsp nbsp nbsp nbsp
+场
+nbsp 特 法兰克
+nbsp nbsp nbsp nbsp
+场
+门 nbsp 兴 汉诺威
+nbsp nbsp nbsp nbsp
+净 销售额
+应派 奖金
+胜平负 c
+期
+玩法 名
+胜平负 c
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+塞 图巴 国民 队
+nbsp nbsp nbsp nbsp
+场
+博阿维 波尔图
+nbsp nbsp nbsp nbsp
+场
+里 nbsp 尔 里 nbsp 昂
+nbsp nbsp nbsp nbsp
+场
+南 nbsp 锡 欧塞尔
+nbsp nbsp nbsp nbsp
+场
+巴 nbsp 萨 西班牙
+nbsp nbsp nbsp nbsp
+场
+马拉加 塞维利
+nbsp nbsp nbsp nbsp
+场
+哥德堡 赫 nbsp 根
+nbsp nbsp nbsp nbsp
+场
+瓦伦西 马 nbsp 竞
+nbsp nbsp nbsp nbsp
+净 销售额
+应派 奖金
+胜平负 d
+期
+玩法 名
+胜平负 d
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+马 nbsp 赛 斯特拉
+nbsp nbsp nbsp nbsp
+场
+巴 nbsp 黎 阿雅克
+nbsp nbsp nbsp nbsp
+场
+勒 nbsp 芒 朗 nbsp 斯
+nbsp nbsp nbsp nbsp
+场
+南 nbsp 特 波尔多
+nbsp nbsp nbsp nbsp
+场
+尼 nbsp 斯 梅 nbsp 斯
+nbsp nbsp nbsp nbsp
+场
+圣埃蒂 雷 nbsp 恩
+nbsp nbsp nbsp nbsp
+场
+索 nbsp 肖 特鲁瓦
+nbsp nbsp nbsp nbsp
+场
+图卢兹 摩纳哥
+nbsp nbsp nbsp nbsp
+净 销售额
+应派 奖金
+盘单 双数 a
+期
+玩法 名
+盘单 双数 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+fc 东京 大 nbsp 宫
+nbsp 上单 nbsp
+场
+横 nbsp 滨 千 nbsp 叶
+nbsp 下双 nbsp
+场
+磐 nbsp 田 名古屋
+nbsp 上 双 nbsp
+场
+大 nbsp 分 京 nbsp 都
+nbsp 上单 nbsp
+场
+广 nbsp 岛 福 nbsp 冈
+nbsp 下单 nbsp
+场
+新 nbsp 泻 清 nbsp 水
+nbsp 上 双 nbsp
+场
+飞 nbsp 脚 甲 nbsp 府
+nbsp 下双 nbsp
+净 销售额
+应派 奖金
+盘单 双数 b
+期
+玩法 名
+盘单 双数 b
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+比勒菲 杜伊斯
+nbsp 下双 nbsp
+场
+美因兹 沙尔克
+nbsp 下单 nbsp
+场
+赫 nbsp 塔 汉 nbsp 堡
+nbsp 上 双 nbsp
+场
+斯图加 沃尔夫
+nbsp 上单 nbsp
+场
+勒 nbsp 沃 纽伦堡
+nbsp 上 双 nbsp
+场
+凯 泽斯 拜 nbsp 仁
+nbsp 下双 nbsp
+场
+nbsp 特 法兰克
+nbsp 下双 nbsp
+场
+门 nbsp 兴 汉诺威
+nbsp 上 双 nbsp
+净 销售额
+应派 奖金
+盘单 双数 c
+期
+玩法 名
+盘单 双数 c
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+塞 图巴 国民 队
+nbsp 下双 nbsp
+场
+博阿维 波尔图
+nbsp 下双 nbsp
+场
+里 nbsp 尔 里 nbsp 昂
+nbsp 上 双 nbsp
+场
+南 nbsp 锡 欧塞尔
+nbsp 上 双 nbsp
+场
+巴 nbsp 萨 西班牙
+nbsp 下双 nbsp
+场
+马拉加 塞维利
+nbsp 下双 nbsp
+场
+哥德堡 赫 nbsp 根
+nbsp 上单 nbsp
+场
+瓦伦西 马 nbsp 竞
+nbsp 下双 nbsp
+净 销售额
+应派 奖金
+盘单 双数 d
+期
+玩法 名
+盘单 双数 d
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+马 nbsp 赛 斯特拉
+nbsp 上 双 nbsp
+场
+巴 nbsp 黎 阿雅克
+nbsp 上 双 nbsp
+场
+勒 nbsp 芒 朗 nbsp 斯
+nbsp 下双 nbsp
+场
+南 nbsp 特 波尔多
+nbsp 下单 nbsp
+场
+尼 nbsp 斯 梅 nbsp 斯
+nbsp 上单 nbsp
+场
+圣埃蒂 雷 nbsp 恩
+nbsp 下双 nbsp
+场
+索 nbsp 肖 特鲁瓦
+nbsp 下双 nbsp
+场
+图卢兹 摩纳哥
+nbsp 上 双 nbsp
+净 销售额
+应派 奖金
+单场 比分 a
+期
+玩法 名
+单场 比分 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+fc 东京 大 nbsp 宫
+nbsp
+场
+横 nbsp 滨 千 nbsp 叶
+nbsp
+场
+磐 nbsp 田 名古屋
+nbsp
+场
+大 nbsp 分 京 nbsp 都
+nbsp
+场
+广 nbsp 岛 福 nbsp 冈
+nbsp
+场
+新 nbsp 泻 清 nbsp 水
+nbsp
+场
+飞 nbsp 脚 甲 nbsp 府
+nbsp
+净 销售额
+应派 奖金
+单场 比分 b
+期
+玩法 名
+单场 比分 b
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+比勒菲 杜伊斯
+nbsp
+场
+美因兹 沙尔克
+nbsp
+场
+赫 nbsp 塔 汉 nbsp 堡
+nbsp
+场
+斯图加 沃尔夫
+nbsp
+场
+勒 nbsp 沃 纽伦堡
+nbsp
+场
+凯 泽斯 拜 nbsp 仁
+nbsp
+场
+nbsp 特 法兰克
+nbsp
+场
+门 nbsp 兴 汉诺威
+nbsp
+净 销售额
+应派 奖金
+单场 比分 c
+期
+玩法 名
+单场 比分 c
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+塞 图巴 国民 队
+nbsp
+场
+博阿维 波尔图
+nbsp
+场
+里 nbsp 尔 里 nbsp 昂
+nbsp
+场
+南 nbsp 锡 欧塞尔
+nbsp
+场
+巴 nbsp 萨 西班牙
+nbsp
+场
+马拉加 塞维利
+nbsp
+场
+哥德堡 赫 nbsp 根
+nbsp
+场
+瓦伦西 马 nbsp 竞
+nbsp
+净 销售额
+应派 奖金
+单场 比分 d
+期
+玩法 名
+单场 比分 d
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+马 nbsp 赛 斯特拉
+nbsp
+场
+巴 nbsp 黎 阿雅克
+nbsp
+场
+勒 nbsp 芒 朗 nbsp 斯
+nbsp
+场
+南 nbsp 特 波尔多
+nbsp
+场
+尼 nbsp 斯 梅 nbsp 斯
+nbsp
+场
+圣埃蒂 雷 nbsp 恩
+nbsp
+场
+索 nbsp 肖 特鲁瓦
+nbsp
+场
+图卢兹 摩纳哥
+nbsp
+净 销售额
+应派 奖金
+nbsp nbsp

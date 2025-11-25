@@ -1,0 +1,104 @@
+nbsp 胜平负 a 期
+玩法 名
+胜平负 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+维 nbsp 京 莫尔德
+nbsp nbsp nbsp nbsp
+场
+索尔纳 埃尔夫
+nbsp nbsp nbsp nbsp
+场
+马尔默 赫尔辛
+nbsp nbsp nbsp nbsp
+场
+普雷斯 利兹联
+nbsp nbsp nbsp nbsp
+净 销售额
+应派 奖金
+盘单 双数 a 期
+玩法 名
+盘单 双数 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+维 nbsp 京 莫尔德
+nbsp 上 双 nbsp
+场
+索尔纳 埃尔夫
+nbsp 上 双 nbsp
+场
+马尔默 赫尔辛
+nbsp 上 双 nbsp
+场
+普雷斯 利兹联
+nbsp 下双 nbsp
+净 销售额
+应派 奖金
+单场 比分 a 期
+玩法 名
+单场 比分 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+维 nbsp 京 莫尔德
+nbsp
+场
+索尔纳 埃尔夫
+nbsp
+场
+马尔默 赫尔辛
+nbsp
+场
+普雷斯 利兹联
+nbsp
+净 销售额
+应派 奖金
+nbsp

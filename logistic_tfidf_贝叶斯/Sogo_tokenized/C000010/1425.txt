@@ -1,0 +1,15 @@
+bpm 企业 流程 管理 business process management soa 服务 导向 架构 service oriented architecture 历经 多年 发展 越来越 成为 人们 焦点 众多 厂商 成为 soa 技术 架构 推动者 包括 ibm bea hp oracle sap
+soa 看作 b s 模式 xml web service 技术 管理软件 结合 组合 单独 业务 流程 实现 复杂的 业务 应用 业务 功能 流程 称为 服务 soa 业务流程 视为 独立 应用程序 运行 平台 复用 组件
+soa 概念 提出 以来 越来越 主流 厂商 bpm soa 应用 今年 月 bea 收购 fuego 扩展 soa bpm 软件 以此 使用 新 bpm 升级 soa 平台
+月 hp oracle 集团 宣布 hp 服务 咨询 集成 services consulting integration 会同 oracle fusion 中间件 加入 soa 投资 组合 hp openview 管理软件 套件 fusion 融合 soa 去年 oracle 收购 bpm 专业 公司 collaxa sap 重新 设计 软件 集成 自由 版本 面向 bpm 中间件 netweaver
+平台 提供商 以外 开源 厂商 试图 占领 拥有 soa 却 缺乏 服务 市场 jboss 公司 月 发布 企业 过程 管理 引擎 围绕 业务 过程 执行 语言 business process execution language bpel 提供 一种 插拔 体系结构 扩展 任务 管理 新 可扩展性
+bpel 用来 编排 web 服务 依然 适合 用来 集成 不是 深入 业务 逻辑
+计世 资讯 ccw research 认为 bpm 技术 方法 上 都 促进 soa 发展 过程 中 大型 平台 厂商 ibm bea sap oracle 会 尝试 建立 一种 新 soa 标准 开源 厂商 努力 构建 一套 工具 不把 禁锢 于用 一种 方法 构建 soa
+bpm it 需求 soa 技术 角度 上 看 bpm soa 融合 具有 先天 优势 bpm 范围 复盖 企业 运营 各个环节 生产 销售 物流 财务 企业 经营 活动 延伸 供应商 经销商
+产品开发 包括 部分 基础 开发 语言 bpel java bpm 服务器 包含 eai bpm 平台 产品 bpm 工具 包括 用户 接口 工具 过程 建模 工具 软件 需求 工具 bpm 套件 bpm 知识 架构 bpm 系统 应用 bpm it 需求 soa 技术 具有 以下 相似 点
+． bpm 涵盖 范围 广泛 需要 完成 事件 触发 完全 不相干 事件 特点 正 soa 松散 耦合 特点 相吻合
+． bpm 需要 部门 区域 协同 中 环境 中 网络 环境 安全性 soa 技术 构架 中 ws security ldap lightweight directory access protocol 轻量级 目录 访问 协议 pki public key infrastructure 公钥 基础设施 架构 数位 签章 机制 完成
+． bpm 系统 构成 元素 种类 繁多 复杂 包含 分布 模块 企业 逻辑 规则 soa 看作 b s 模式 xml web service 技术 管理软件 延续
+当前 多数 soa 环境 提供 系统管理 工具 系统管理员 使用 协助 管理 soa 架构 下 模块 安装 移除 启动 目前 能够 实现 soa 产品 包括 microsoft biztalk server webmethods business integrator ibm seebeyond tibco vignette
+soa 提出 以前 大部分 bpm 产品 流程图 中 采用 自有 定义 流程 逻辑
+． 企业 bpm 系统 实施 往往 最 简单 逐渐 提升 复杂的 bpm 系统 soa 模块化 特性 正好 吻合 特性

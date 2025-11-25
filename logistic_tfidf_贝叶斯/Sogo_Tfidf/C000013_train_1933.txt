@@ -1,0 +1,17 @@
+康乃馨 关爱 行动 网上 调查
+母亲 更年期 有没有 出现 反常现象
+没有
+没注意
+母亲 更年期 出现 反常现象 时 有没有 帮助
+没有
+无所谓
+母亲 提供 帮助
+带 看 医生
+买 保健品
+心理咨询
+没有 帮助
+认为 更年期 发生 身体 情绪 症状 需要 药物 调整
+需要
+不需要
+var newwin null function winopen url if newwin newwin closed newwin loadwin url win poll else newwin focus function loadwin url name width height var str scrollbars resizable location height height innerheight height width width innerwidth width if window screen var ah screen availheight var aw screen availwidth var xc aw width var yc ah height str left xc screenx xc str top yc screeny yc return window open url name str
+想 了解 母亲 更多更好 关爱 帮助 平稳 渡过 更年期 请 参加 搜狐 健康网 康乃馨 关爱 行动 母亲节 网上 直播 活动 届时 知名 妇科 专家 嘉宾 共同 探讨 更加 理解 方式 帮助 母亲 更好 渡过 更年期

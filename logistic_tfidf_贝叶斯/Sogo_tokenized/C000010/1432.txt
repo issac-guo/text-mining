@@ -1,0 +1,14 @@
+cnet 科技 资讯网 国际 报道 英国 内阁 办公室 ibm 公司 正 合作 测试 一种 公 民营 单位 皆 使用 安全 开放 源代码 环境
+英国 中央 信息 保证 中心 central sponsor for information assurance csia 本周 表示 这项 行动 向公 民营 单位 确保 linux 能够 复杂的 环境 中 提供 安全 保障
+新 设计 强化 安全 机制 selinux ibm websphere 一种 强制性 存取 管制 mac 应用软件
+csia 主任 stephen marsh 表示 希望 借由 websphere 中间件 复杂 环境 中 使用 selinux 一套 应用软件 搭配 安全 政策
+指出 unix windows 环境 中 系统管理 特权 允许 不对 人 得到 无 限制 存取 权利
+marsh 说 强制 存取 管制 定义 系统管理员 权限 安全 政策 控制 提高 权限 root user 超级 使用者 管理员 仍 只能 安全 政策 允许 范围 内 动作
+黑客 通常 root user 身份 登入 取得 所有 权利 进入 所有 模式 许可 控制 整个 系统
+近年来 开放 源代码 软件 逐渐 受到 欢迎 服务器 领域 慢慢 桌面 扩张 csia 急于 安全 观点 进行 测试
+marsh 表示 linux 起于 学术 开发 员 社区 想 看看 复杂的 商业 环境 中有何 表现 开发工具 系统管理员 能够 简单 执行 一项 安全 政策
+下个月 ibm 伙伴 tresys belmin 英格兰 东北部 城市 durham 民间 公司 darlington health trust 展开 第一波 测试 csia 预期 公司 现用 linux 平台 顺利 过渡 selinux
+ibm linux 策略 经理 adam jollans 表示 selinux 安全 带入 下一代 绝佳 范例 政府部门 间 信息 存取 更 开放 不减少 功能 前提 下 提升 安全 水准
+csia 承认 单位 确实 鼓励 公家机关 使用 安全的 开放 源代码 架构 会 软件商 合作 推荐 适合的 专有 产品
+csia 监定 首长 harvey mattinson 表示 尽可能 使用 开放 源代码 政府 政策 微软 很好的 合作 关系 不可知论 每个 人 合作
+marsh 还 说 转换 政府 系统 架构 上 试着 提供 不同 方式 选择

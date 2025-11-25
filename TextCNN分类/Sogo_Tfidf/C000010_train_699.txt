@@ -1,0 +1,13 @@
+cnet 科技 资讯网 国际 报道 软件 开发人员 已经 推出 软件 使 office 能够 处理 opendocument 格式 文件 可能 目前 互不 兼容 桌面 软件 间 搭起 一座 桥
+参与 开放 源代码 openoffice org 项目 工程师 爱德华兹 周四 groklaw 网站 上 讨论 该软件 插件 该软件 旨在 office 能够 处理 opendocument odf 格式文件
+该软件 作用 能够 象 设想 标志 微软 opendocument 支持者 争论 进入 新 阶段
+office 不对 opendocument 提供 机 支持 微软 认为 opendocument 需求 不足 opendocument 功能 上 无法 office 相媲美
+redmonk 分析师 斯蒂芬 表示 第三方 产品 能够 office 中 保存 opendocument 文件 强化 基于 opendocument 产品 工作 场所 地位 有助于 用户 慢慢 转向 基于 opendocument 应用软件
+opendocument 插件 会 阻止 人们 使用 微软 竞争对手 产品 希望 odf 格式 保存 文件 人们 能够 使用 微软 office 无需 使用 openoffice 产品
+斯蒂芬 说 微软 来说 可能 好事
+上周五 微软 信息 工人 部门 总经理 耶兹 表示 微软 没有 插件 开发人员 进行 合作 但耶兹 说 该软件 开发 不感到 吃惊
+第三方 开发人员 经常 会 开发 信息 格式 转换 一种 格式 工具 可能 市场 驱动 型 技术 能够 满足 客户 互操作性 需求 证据
+上周三 美国 麻萨诸塞 州政府 公开 表示 odf office 插件 需求 还 正在 寻求 相关 工具 二进制 office 格式 转换 基于 xml 格式 odf
+爱德华兹 表示 愿意 满足 麻萨诸塞 州政府 要求 建议 office 插件 进行 测试
+爱德华兹 表示 插件 面向 使用 微软 桌面 软件 在短期内 很难 转向 openoffice 产品 用户
+斯蒂芬 指出 微软 office 中 xml 不是 二进制 文件格式 缺省 设置 未来 数年 客户 需要 文件格式 方面 做出 决择

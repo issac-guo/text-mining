@@ -1,0 +1,66 @@
+成人 注射 疫苗 了解 程度 问卷调查
+问题 性别
+男
+女
+nbsp
+问题 年龄
+岁 以上
+nbsp
+问题 从事 职业 属于
+公务员
+企业 人员
+服务性 行业
+自由职业者
+nbsp
+问题 是否 知道 成人 需要 接种 疫苗
+请 继续 回答 题
+否 请 跳 题
+nbsp
+问题 何种 途径 了解 成人 应该 注射 疫苗
+媒体 报刊 杂志 电视 网络
+医生 提醒
+科普 讲座
+nbsp
+问题 是否 知道 疫苗 计划 内 疫苗 卡介苗 乙肝疫苗 脊髓灰质炎 疫苗 百白破 三联 疫苗 麻疹 疫苗 乙脑 疫苗 流脑 疫苗 还 包括 计划外 疫苗
+请 继续 回答 题
+否 请 跳 题
+nbsp
+问题 以下 听说 计划外 疫苗
+流感疫苗
+肺炎 疫苗
+麻腮风 三联 疫苗
+甲肝 乙肝疫苗
+hib 疫苗
+球蛋白
+狂犬病 疫苗
+口服 痢疾 双价 疫苗
+nbsp
+问题 认为 成人 是否 接种 疫苗 必要
+请 继续 题
+否 请 跳 题
+nbsp
+问题 认为 成人 接种 疫苗 好处
+疫苗 使 人体 终身免疫 疾病 一劳永逸
+现在 世界 上 出现 新型 病毒 接种 疫苗 防止 感染 此类 新病毒
+成年人 交往 接触 细菌 病毒 机会 接种 疫苗 以防万一
+nbsp
+问题 认为 成人 没有 必要 接种 疫苗
+成人 抵抗力 孩子 强
+小时候 已经 接种 疫苗
+成人 传染病 很 容易 治愈
+nbsp
+var newwin null function winopen url if newwin newwin closed newwin loadwin url win poll else newwin focus function loadwin url name width height var str scrollbars resizable location height height innerheight height width width innerwidth width if window screen var ah screen availheight var aw screen availwidth var xc aw width var yc ah height str left xc screenx xc str top yc screeny yc return window open url name str
+成人 注射 疫苗 调查
+会 主动 接种 成人 疫苗
+会
+不会
+nbsp
+请 接种 重要性 乙肝 肺炎 流感疫苗 进行 排序
+乙肝 流感 肺炎
+乙肝 肺炎 流感
+流感 乙肝 肺炎
+流感 肺炎 乙肝
+肺炎 乙肝 流感
+肺炎 流感 乙肝
+nbsp
+var newwin null function winopen url if newwin newwin closed newwin loadwin url win poll else newwin focus function loadwin url name width height var str scrollbars resizable location height height innerheight height width width innerwidth width if window screen var ah screen availheight var aw screen availwidth var xc aw width var yc ah height str left xc screenx xc str top yc screeny yc return window open url name str

@@ -1,0 +1,459 @@
+自动 滚动
+var thefloaters new floaters
+thefloaters play
+var formlist
+formlist formlist
+formlist formlist 自动 滚动
+thefloaters additem formdiv document body clientwidth formlist
+thefloaters play
+timescrollcentall
+setcookie sports menright
+setcookie sports menleft
+setcookie sports centleft setcookie sports centright setcookie sports centtime 休息
+搜狐 直播员 各位朋友 大家 好 搜狐 体育 大家 直播 nba 常规赛 国王队 迎战 马刺队 比赛 欢迎 收看
+搜狐 直播员 前 五场 比赛 中 面对 西区 老大 国王队 不错 目前 落后 马刺队
+搜狐 直播员 国王队 能否 主场 拿下 这场 比赛 总比分 追成 再 进行 最后 决战
+搜狐 直播员 马刺队 首发 勃文 邓肯 莫罕默 德 吉诺 比利 帕克
+搜狐 直播员 国王队 首发 毕比 维尔士 米勒 阿泰斯特 托马斯
+搜狐 直播员 第一节 比赛
+搜狐 直播员 邓肯 米勒 跳球
+搜狐 直播员 马刺队 进攻 秒 违例
+搜狐 直播员 阿泰斯特 失误 霍利断 球 反击
+搜狐 直播员 霍利 三分 远投 没能 投中
+搜狐 直播员 国王队 进攻 阿泰斯特 三分 没能 投中
+搜狐 直播员 帕克抢 篮板球 反击
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 帕克跳 投 率先 得分
+搜狐 直播员 托马斯 失误 帕克断 球 反击
+搜狐 直播员 托马斯 邓肯 手里 断球 反击 勃文 抢球 时 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 维尔士 罚球 第一 罚球 进
+搜狐 直播员 维尔士 罚球 两罚 一中
+搜狐 直播员 米 球 再 毕比 上篮 不中
+搜狐 直播员 托马斯 抢 前场 篮板球 毕比 跳投 不中 吉诺 比利 抢 篮板球
+搜狐 直播员 帕克 上篮 偏出 米勒 抢下 篮板球 反击
+搜狐 直播员 阿泰斯特 跳投 三分 不中 抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 阿泰斯特 传球 托马斯 上 篮球 进
+搜狐 直播员 吉诺 比利 跳投 三分 偏出 霍利抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 邓肯接 霍利 传球 上篮得分
+搜狐 直播员 造成 维尔士 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 邓肯 加 罚球 进
+搜狐 直播员 帕克跳 投不中
+搜狐 直播员 国王队 进攻 米勒 跳投 不中
+搜狐 直播员 毕比 跳投 偏出 邓肯抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 勃文 接吉诺 比利 传球 三分 远投 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 米勒 助攻 托马斯 上 篮球 进
+搜狐 直播员 造成 吉诺 比利 犯规
+搜狐 直播员 托马斯 加 罚球 进
+搜狐 直播员 吉 诺比 利上篮 不中 托马斯 抢下 篮板球
+搜狐 直播员 托马斯 传球 出现 失误
+搜狐 直播员 帕克 失误 托马斯 断球 反击
+搜狐 直播员 霍利 米勒 手里 断球
+搜狐 直播员 霍利 传球 失误
+搜狐 直播员 内斯特 洛维奇 换下 邓肯
+搜狐 直播员 维尔士 失误 勃文断 球 反击
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 帕克 接到 吉诺 比利 传球 上 篮球 进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 维尔士 跳投 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 勃文 传球 霍利跳 投球 进
+搜狐 直播员 阿泰斯特 跳投 没能 投中
+搜狐 直播员 国王队 暂停
+搜狐 直播员 第一节 比赛
+搜狐 直播员 暂停 时间 比赛 继续 进行
+搜狐 直播员 芬利 上场 换下 吉诺 比利
+搜狐 直播员 芬利 跳投 三分 不中 托马斯 抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 毕比 跳投 球进
+搜狐 直播员 霍利跳 投 三分 不中 维尔士 抢 篮板球
+搜狐 直播员 阿泰斯特 跳投 不中 霍利抢 下 篮板球
+搜狐 直播员 帕克 失误 毕比 抢断 反击
+搜狐 直播员 米勒 三分 没能 投中
+搜狐 直播员 帕克抢 篮板球 反击
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 帕克跳 投球 进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 米勒 上 篮球 进
+搜狐 直播员 造成 内斯特 洛维奇 犯规
+搜狐 直播员 邓肯 换下 霍利
+搜狐 直播员 马丁换 下 托马斯
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 米勒 加 罚球 进
+搜狐 直播员 米勒 防守 犯规
+搜狐 直播员 阿卜杜拉 拉希姆 换下 米勒
+搜狐 直播员 马刺队 暂停
+搜狐 直播员 第一节 比赛
+搜狐 直播员 贾奇换 下 阿泰斯特
+搜狐 直播员 吉诺 比利 换下 内斯特 洛维奇
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 芬利 接帕克 传球 跳投 球进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 贾奇 三分 远投 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 邓肯接 吉诺 比利 传球 上 篮球 进
+搜狐 直播员 马丁 跳投 不中 帕克抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 帕克 突破 上 篮球 进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 毕比 接 阿卜杜拉 拉希姆 传球 跳投 球进
+搜狐 直播员 马刺队 投篮不中 维尔士 抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 马丁 接 维尔士 传球 跳投 得分
+搜狐 直播员 邓肯 进攻 犯规
+搜狐 直播员 范埃克 塞尔 上场 换下 帕克
+搜狐 直播员 阿卜杜拉 拉希姆 失误 范埃克 塞尔 断球 反击
+搜狐 直播员 范埃克 塞尔 跳投 三分 不中 维尔士 抢下 篮板球
+搜狐 直播员 阿卜杜拉 拉希姆 进攻 犯规
+搜狐 直播员 阿泰斯特 换下 维尔士
+搜狐 直播员 贾奇 防守 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第一节
+搜狐 直播员 范埃克 塞尔 罚球 两罚 两中
+搜狐 直播员 阿泰斯特 跳投 没能 投中
+搜狐 直播员 第一节 比赛 结束 马刺队 领先于 国王队
+setcookie sports menleft 第一节
+setcookie sports menright
+搜狐 直播员 第二节 比赛
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 哈特 突破 上 篮球 进
+搜狐 直播员 范埃克 塞尔 失误 贾奇断 球 反击
+搜狐 直播员 国王队 暂停
+搜狐 直播员 第二节 比赛 才 进行 秒 时间
+搜狐 直播员 暂停 时间 比赛 继续 进行
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 阿卜杜拉 拉希姆 上 篮球 进
+搜狐 直播员 范埃克 塞尔 跳投 偏出
+搜狐 直播员 哈特 抢下 篮板球
+搜狐 直播员 阿卜杜拉 拉希姆 走步 违例
+搜狐 直播员 芬利 失误 贾奇断 球 反击
+搜狐 直播员 哈特 跳投 不中 吉诺 比利 抢 篮板球
+搜狐 直播员 哈特 芬利 手里 断球
+搜狐 直播员 吉诺 比利 阿卜杜拉 拉希姆 手里 断球
+搜狐 直播员 巴里 跳投 不中 补篮 不中
+搜狐 直播员 马丁抢 篮板球 反击
+搜狐 直播员 马丁 上篮 不中 邓肯抢 篮板球
+搜狐 直播员 贾奇抢 球时 犯规
+搜狐 直播员 维尔士 换下 贾奇
+搜狐 直播员 勃文 换下 吉诺 比利
+搜狐 直播员 毕比 换下 哈特
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 巴里 罚球 第一 罚球 进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 巴里 第二 罚 进
+搜狐 直播员 邓肯 防守 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 维尔士 罚球 两罚 两中
+搜狐 直播员 邓肯 跳投 不中 阿卜杜拉 拉希姆 抢 篮板球
+搜狐 直播员 毕比 跳投 三分 不中 邓肯抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 邓肯 上 篮球 进
+搜狐 直播员 毕比 上 篮球 进
+搜狐 直播员 阿卜杜拉 拉希姆 防守 犯规
+搜狐 直播员 邓肯 罚球 两罚 不中
+搜狐 直播员 马丁抢 篮板球 反击
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 阿泰斯特 分球 毕比 三分 远投 命中
+搜狐 直播员 马刺队 暂停
+搜狐 直播员 第二节 比赛
+搜狐 直播员 暂停 时间 比赛 继续 进行
+搜狐 直播员 内斯特 洛维奇 换下 邓肯
+搜狐 直播员 帕克 换下 芬利
+搜狐 直播员 霍利换 下 范埃克 塞尔
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 帕克 突破 上 篮球 进
+搜狐 直播员 造成 毕比 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 帕克加 罚球 进
+搜狐 直播员 马丁 上篮 不中 勃文 抢 篮板球
+搜狐 直播员 内斯特 洛维奇 跳投 汪中 维尔士 抢 篮板球 反击
+搜狐 直播员 霍利 防守 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 阿卜杜拉 拉希姆 罚球 两罚 一中 内斯特 洛维奇 抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 巴里 跳投 球进
+搜狐 直播员 维尔士 上篮 不中 阿卜杜拉 拉希姆 抢 篮板球
+搜狐 直播员 阿卜杜拉 拉希姆 进攻 犯规
+搜狐 直播员 帕克跳 投偏 出 阿泰斯特 抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 阿泰斯特 跳投 球进
+搜狐 直播员 勃文 跳投 三分 偏出
+搜狐 直播员 霍利抢 前场 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 霍利 传球 勃文 三分 远投 命中
+搜狐 直播员 毕比 跳投 不中 霍利抢 下 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 帕克上 篮球 进
+搜狐 直播员 勃文 防守 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 维尔士 罚球 两罚 一中
+搜狐 直播员 吉诺 比利 抢 篮板球 反击
+搜狐 直播员 勃文 跳投 不中 抢 篮板球
+搜狐 直播员 勃文 补篮 不中 邓肯抢 篮板球
+搜狐 直播员 托马斯 抢球 时 犯规
+搜狐 直播员 比赛 进入 官方 暂停 时间
+搜狐 直播员 第二节 比赛
+搜狐 直播员 暂停 时间 比赛 继续 进行
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 邓肯 罚球 两罚 两中
+搜狐 直播员 米勒 上篮 不中 邓肯抢 下 篮板球
+搜狐 直播员 霍利跳 投不中 毕比 抢下 篮板球
+搜狐 直播员 米勒 跳投 偏出
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 维尔士 抢 篮板球 上 篮球 进
+搜狐 直播员 邓肯 跳投 偏出 毕比 抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 维尔士 失误 邓肯 断球 扣 篮球 进
+搜狐 直播员 霍利 防守 犯规 托马斯 罚球 两罚 一中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 霍利上 篮球 进
+搜狐 直播员 造成 米勒 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 霍利加 罚球 进
+搜狐 直播员 米勒 传球 出现 失误
+搜狐 直播员 马刺队 暂停
+搜狐 直播员 第二节 秒
+搜狐 直播员 暂停 时间 比赛 继续 进行
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第二节
+搜狐 直播员 吉诺 比利 接霍利 传球 跳投 球进
+搜狐 直播员 维尔士 超 远距离 投篮不中
+搜狐 直播员 第二节 比赛 结束 马刺队 领先于 国王队
+搜狐 直播员 邓肯 得到 分
+搜狐 直播员 帕克 分
+搜狐 直播员 毕比 得到 分 国王队 得分 最多
+搜狐 直播员 休息 一会儿 再 来看 三 四节 比赛
+setcookie sports menleft 第一节 第二节
+setcookie sports menright
+搜狐 直播员 第三节 比赛
+搜狐 直播员 帕克 防守 犯规
+搜狐 直播员 毕比 跳投 不中
+搜狐 直播员 吉诺 比利 抢下 篮板球
+搜狐 直播员 帕克跳 投不中 米勒 抢下 篮板球
+搜狐 直播员 米勒 进攻 违例
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 吉诺 比利 得球 跳投 三分 命中
+搜狐 直播员 米勒 跳投 偏出 邓肯抢 篮板球
+搜狐 直播员 吉诺 比利 三分 不中 米勒 抢下 篮板球 反击
+搜狐 直播员 吉诺 比利 抢球 时 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 阿泰斯特 罚球 两罚 一中
+搜狐 直播员 勃文 接吉诺 比利 传球 三分 远投 命中
+搜狐 直播员 阿泰斯特 进攻 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 马刺队 进攻 勃文接 帕克 传球 后 三分 远投 命中
+搜狐 直播员 第三节 后 马刺队 打出 小高潮
+搜狐 直播员 国王队 暂停
+搜狐 直播员 第三节 比赛
+搜狐 直播员 第三节 后 马刺队 打出 小高潮
+搜狐 直播员 暂停 时间 比赛 继续 进行
+搜狐 直播员 阿泰斯特 跳投 不中 霍利抢 篮板球
+搜狐 直播员 霍利跳 投不中
+搜狐 直播员 托马斯 进攻 犯规
+搜狐 直播员 米勒 防守 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 吉诺 比利 罚球 得到 一分
+搜狐 直播员 吉 诺比 利上篮 不中
+搜狐 直播员 阿卜杜拉 拉希姆 换下 托马斯
+搜狐 直播员 马丁换 下 米勒
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 邓肯接 吉诺 比利 传球 上 篮球 进
+搜狐 直播员 维尔士 进攻 违例
+搜狐 直播员 国王队 短暂 停
+搜狐 直播员 暂停 时间 比赛 继续 进行
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 吉诺 比利 突破 上 篮球 进
+搜狐 直播员 毕比 失误 邓肯 断球 反击
+搜狐 直播员 维尔士 抢球 时 犯规
+搜狐 直播员 帕克跳 投不中 阿卜杜拉 拉希姆 抢下 篮板球
+搜狐 直播员 帕克 防守 犯规
+搜狐 直播员 巴里 换下 霍利
+搜狐 直播员 巴里 换下 吉诺 比利
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 毕比 罚球 两罚 两中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 巴里 接到 吉诺 比利 传球 三分 远投 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 维尔士 接 米勒 传球 三分 远投 命中
+搜狐 直播员 毕比 抢球 时 犯规
+搜狐 直播员 阿泰斯特 犯规
+搜狐 直播员 勃文 跳投 偏出
+搜狐 直播员 阿卜杜拉 拉希姆 抢下 篮板球
+搜狐 直播员 巴里 抢球 时 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 芬利 犯规 毕比 罚球 两罚 两中
+搜狐 直播员 芬利 三分 不中
+搜狐 直播员 阿泰斯特 跳投 三分 不中 勃文 抢 篮板球
+搜狐 直播员 阿泰斯特 抢球 时 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 帕克 罚球 两罚 两中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 毕比 接 阿卜杜拉 拉希姆 传球 跳投 球进
+搜狐 直播员 帕克 上篮 不中 贾奇抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 贾奇 传球 维尔士 上 篮球 进
+搜狐 直播员 马刺队 暂停
+搜狐 直播员 第三节 比赛
+搜狐 直播员 暂停 时间 比赛 继续 进行
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 芬利 跳投 球进
+搜狐 直播员 维尔士 传球 出界
+搜狐 直播员 芬利 跳投 不中
+搜狐 直播员 毕比 抢 篮板球 反击
+搜狐 直播员 毕比 上篮 不中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 阿卜杜拉 拉希姆 补 篮球 进
+搜狐 直播员 贾奇 防守 犯规
+搜狐 直播员 吉诺 比利 换下 巴里
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 帕克 罚球 两罚 一中
+搜狐 直播员 维尔士 抢 篮板球 反击
+搜狐 直播员 阿泰斯特 换下 维尔士
+搜狐 直播员 内斯特 洛维奇 换下 邓肯
+搜狐 直播员 阿卜杜拉 拉希姆 走步 违例
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 帕克 突破 上 篮球 进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 毕比 突破 上篮 回敬 球
+搜狐 直播员 毕比 抢球 时 犯规
+搜狐 直播员 霍利换 下 芬利
+搜狐 直播员 维尔士 换下 贾奇
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 帕克 罚球 两罚 两中
+搜狐 直播员 吉诺 比利 防守 犯规
+搜狐 直播员 阿卜杜拉 拉希姆 罚球 第一 罚 不中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 第二 罚球 进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 帕克上 篮球 进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 马丁 接 毕比 传球 扣 篮球 进
+搜狐 直播员 马丁抢 球时 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 帕克 罚球 两罚 两中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 阿卜杜拉 拉希姆 跳投 三分 不中 维尔士 抢 篮板球 上 篮球 进
+搜狐 直播员 帕克跳 投不中 维尔士 抢 篮板球 反击
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 马丁 三分 远投 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第三节
+搜狐 直播员 帕克 三分 远投 命中
+搜狐 直播员 第三节 比赛 结束 马刺队 领先于 国王队
+搜狐 直播员 第四节 比赛
+搜狐 直播员 阿泰斯特 防守 犯规
+搜狐 直播员 吉诺 比利 跳投 偏出
+搜狐 直播员 维尔士 抢下 篮板球
+搜狐 直播员 毕比 三分 不中
+搜狐 直播员 马丁抢 篮板球 反击
+搜狐 直播员 阿泰斯特 跳投 三分 没能 投中
+搜狐 直播员 吉诺 比利 得球 反击
+搜狐 直播员 勃文上 篮球 进
+搜狐 直播员 邓肯 防守 犯规
+搜狐 直播员 阿卜杜拉 拉希姆 罚球 两罚 一中
+搜狐 直播员 阿卜杜拉 拉希姆 抢下 篮板球
+搜狐 直播员 霍利抢 球时 犯规
+搜狐 直播员 芬利 换下 勃文
+搜狐 直播员 毕比 跳投 不中 范埃克 塞尔抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 霍利 三分 远投 命中
+搜狐 直播员 维尔士 跳投 三分 不中
+搜狐 直播员 芬利 抢下 篮板球
+搜狐 直播员 国王队 暂停
+搜狐 直播员 第四节 比赛
+搜狐 直播员 暂停 时间 比赛 继续 进行
+搜狐 直播员 芬利 跳投 不中
+搜狐 直播员 马丁抢 篮板球 反击
+搜狐 直播员 范埃克 塞尔抢 球时 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 马丁 罚球 第一 罚球 进
+搜狐 直播员 第二 罚 进
+搜狐 直播员 芬利 跳投 三分 没能 投中
+搜狐 直播员 维尔士 抢 篮板球
+搜狐 直播员 阿泰斯特 进攻 犯规
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 芬利 跳投 命中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 维尔士 上 篮球 进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 芬利 接 邓肯 传球 扣 篮球 进
+搜狐 直播员 霍利 防守 犯规
+搜狐 直播员 勃文 换下 吉诺 比利
+搜狐 直播员 巴里 换下 邓肯
+搜狐 直播员 内斯特 洛维奇 换下 霍利
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 阿泰斯特 罚球 第一 罚球 进
+搜狐 直播员 第二 罚 进
+搜狐 直播员 内斯特 洛维奇 上篮 不中 阿泰斯特 抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 阿泰斯特 上篮 不中 阿卜杜拉 拉希姆 补 篮球 进
+搜狐 直播员 马刺队 进攻 违例
+搜狐 直播员 米勒 换下 阿卜杜拉 拉希姆
+搜狐 直播员 马丁 三分 不中 范埃克 塞尔抢 篮板球
+搜狐 直播员 内斯特 洛维奇 失误 毕比 断球 反击
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 毕比 传球 马丁 上 篮球 进
+搜狐 直播员 马刺队 暂停
+搜狐 直播员 第四节 比赛
+搜狐 直播员 暂停 时间 比赛 继续 进行
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 吉诺 比利 上篮得分
+搜狐 直播员 造成 维尔士 犯规
+搜狐 直播员 吉诺 比利 加罚 不中 霍利抢 下 篮板球
+搜狐 直播员 阿卜杜拉 拉希姆 进攻 犯规
+搜狐 直播员 吉诺 比利 跳投 三分 不中 毕比 抢 篮板球
+搜狐 直播员 毕比 跳投 不中 阿卜杜拉 拉希姆 得球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 毕比 突破 上 篮球 进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 帕克跳 投球 进
+搜狐 直播员 马丁 跳投 不中 霍利抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 邓肯跳 投球 进
+搜狐 直播员 霍利 防守 犯规
+搜狐 直播员 芬利 换下 霍利
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 阿泰斯特 罚球 第一 罚球 进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 第二 罚 进
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 芬利 跳投 球进
+搜狐 直播员 芬利 抢球 时 犯规
+搜狐 直播员 阿泰斯特 罚球 两罚 两中
+搜狐 直播员 马刺队 进攻 维尔士 犯规
+搜狐 直播员 吉诺 比利 失误 阿卜杜拉 拉希姆 抢断 反击
+搜狐 直播员 帕克跳 投球 进
+搜狐 直播员 阿卜杜拉 拉希姆 跳投 不中 邓肯抢 篮板球
+搜狐 直播员 帕克 上篮 不中 再 上篮 不中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 勃文 抢 篮板球 跳投 球进
+搜狐 直播员 国王队 暂停
+搜狐 直播员 第四节 比赛
+搜狐 直播员 暂停 时间 比赛 继续 进行
+搜狐 直播员 贾奇换 下 阿泰斯特
+搜狐 直播员 哈特 换下 维尔士
+搜狐 直播员 威廉姆斯 换下 毕比
+搜狐 直播员 普林斯 换下 马丁
+搜狐 直播员 波 塔潘科 换下 阿卜杜拉 拉希姆
+搜狐 直播员 贾奇 跳投 不中 莫罕默 德得球 反击
+搜狐 直播员 巴里 上 篮球 进
+搜狐 直播员 普林斯 上篮 不中 莫罕默 德 抢 篮板球
+搜狐 直播员 国王队 进攻 投篮不中
+搜狐 直播员 莫罕默 德 抢 篮板球 反击
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 巴里 三分 远投 命中
+搜狐 直播员 哈特 上篮 不中 莫罕默 德 抢 篮板球
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 波 塔潘科 莫罕默 德 手里 断球 跳投 球进
+搜狐 直播员 奥博 托 跳投 不中 莫罕默 德 抢 篮板球
+搜狐 直播员 威廉姆斯 抢球 时 犯规
+搜狐 直播员 莫罕默 德 罚球 第一 罚 不中
+setcookie sports centleft setcookie sports centright setcookie sports centtime 第四节
+搜狐 直播员 莫罕默 德 第二 罚球 进
+搜狐 直播员 国王队 再 进攻 没能 得分
+搜狐 直播员 全场 比赛 结束 马刺队 战胜 国王队 总比分 淘汰 对手
+搜狐 直播员 帕克 得到 分为 全场 最高分
+搜狐 直播员 勃文 分 邓肯 分
+搜狐 直播员 巴里 分 芬利 分 吉诺 比利 分

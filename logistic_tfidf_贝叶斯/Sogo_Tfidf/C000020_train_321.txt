@@ -1,0 +1,218 @@
+nbsp 套路 结构 分析 合理性
+马焱俊 上海 新东方 gre toeic 阅读 主讲 教师 gre 考试 全面 深入 研究 考场 中 巨大成功 有幸 成为 上海 新东方 大家庭 一员 成为 国外 考试 部中 最 年轻 老师
+希望 活力 热情 感染 一位 迷茫 坚强 走 光荣的 荆棘 路 中 gre 考生 详实 幽默 课程 诠释 丰富 新东方 精神 新东方 恢宏 舞台 上 聚焦 出 所有 生命 光和热 my
+motto 座右铭 不要 模糊不清 未来 担扰 清清楚楚 地为 现实 努力 即可
+以来 新东方 老师 深入研究 ets 考试 过程 中 形成 很多 独到 深刻的 认识 系统 解题技巧 某种意义 说 新东方 老师 ets 中 高层 出题者 变成 counterpart 辨证 统一 关系
+ets 出题者 极尽 所能 考试 变得复杂 烦难 新东方 力求 拨云见日 揭示 种种 试题 背后 隐藏 秘密
+近日 笔者 网上 搜索 发现 gre research 一份 研究 论文 主要 内容 涉及 名叫 source
+finder 软件 实际 使用 效果 评估 论文 发表 核心 软件 source
+finder 开发 帮助 ets internet 上 自动检索 数字 论文库 ebsco 中 文献 从中 提炼出 符合 ets 考试 风格 要求 gre gmat toefl 样本 文章 开发 初衷 软件 主要 希望 减少 ets 寻找 合适 文章 时间 扩大 现有 合适 备用 文章 储备 正规化 从笔 考到 机考 转变 过程 提供 管理层 item
+writer 负责 审查 文章 是否 符合 gre 风格 工作人员 评估 文章 重新 考察 机会 新 item writer 提供 合适 不合适 文章 实例
+项目 投入 哥伦比亚大学 教授 rebecca
+passonneau 负责 教授 曾 着力 研究 时态 语法 规范 语义学 计算 模型 项目 资金 gre 委员会 ets 方面 提供 最后 负责 验收
+软件开发 相对 重要性 ets 整体 考试 发展 规划 中 地位
+报告 中 透露 出 很多 gre 阅读 考试 秘密 背景 笔者 认为 内容 教学研究 深入 考试 多角度 认识 都 一定 帮助 作用 除去 该软件 评测 机理 实际 使用 效果 评估 无关 内容 后 论文 重要 内容 做 一定 介绍 分析
+套路 结构 分析 合理性
+报告 中 摘录 gre 内部 培训 手则 中 一段 内容 可谓 gre 文章 风格 特点 最 官方 权威 诠释 原文
+reading comprehension passages generally rely on some kind of tension to
+give them difficulty a discussion or argument that develops in a linear fashion
+toward a conclusion is usually too simple to support challenging items the
+requisite tension can take various forms a conflict between different or
+opposing arguments about something an unexpected finding that challenges
+previously established ways of understanding something a disagreement about
+what evidence is relevant to the solution of a particular problem etc but
+disagreement or contrast or opposition is not in itself enough to provide the
+tension a passage that merely states or describes opposing positions without
+discussing in much detail the reasoning behind them will not support very many
+or very complex items for ex le instead of saying that brown believed x and
+smith believed y a passage might tell us that brown heavily influenced by
+such and such school of thought tended to assume a and therefore believed x
+smith on the other hand had access to information that brown did not have
+namely b and c and this information led smith to conclude y however smith
+interpreted b in such a way that it seemed logical to conclude y when in fact
+this interpretation was ill founded the more interdependent details the more
+logical twists and turns the better naturally a passage containing this kind
+of density can only be created from a source that provides the requisite
+information and such sources are not easy to find
+该段 内容 如下 几点 思考 启示
+选段 核心 概念 tension 一词 复习 中后期 gre 考生 很少 有人 能够 做到 substantial
+understanding 完全 理解 通原文 借此 回答 好 之后 题目 考试 阅读 水平 要求 太高 ets 处心积虑 设置 种种 障碍 破坏 理解 全文 可能性
+考生 读 文章 产生 黑云 压 头头 欲 催 压抑感 完全 正常的
+这种 考生 读者 预期 获得 感觉 方式 得来 文章 必须 针锋相对 观点 产生 矛盾 新 发现 已有 观点 认识 挑战 问题 解决方案 分歧 不仅如此 必须 还要 充分 细节 逻辑 论证 推理 支持 分歧 对比
+细节 越 独立 逻辑 越 纠缠 文章 带给 读者 这种 tension 感觉 越强 引文 中 提到 简单 例子 几乎 很多 gre 阅读文章 发展 基本 结构 可谓 经典 范例
+强 对比 简单 线性 发展 文章 不能 成为 gre 阅读文章 高级 口译 中 阅读文章 长度 很长 时间 压力 很大 gre 文章 风格 完全 不同
+推荐 快速 扫 每段 几句话 力争 把握 全文 处理 手法 基于 文章 套路 线性 话 产生
+段 文字 思想 几乎 所有 gre 阅读文章 中 都 得到 验证 所有 gre 文章 都 议论文 部分 说明性 叙述性 特点 比较 重 文章 同样 成功 带给 读者 压力 之感
+例子 几乎 到处 都 大家 谈之色 变 伊斯兰 法 著名 文章 全文 介绍 伊斯兰 法 犹太 法 罗马 天主 法 三种 宗教法 不同
+单纯 谈 不同 不是 一篇 合格 gre 阅读 全文 很多 比重 谈 i j r 三法 间 相似性 何种 程度 相同 差别 细微 更 统一 交织 一起 求同存异 大同小异 全文 难度 徒然 飚 升 几乎 现场 难以 理解
+龙虾 左 螯 右 螯 比目鱼 左眼 右眼 蜗牛 壳 左旋 右旋 厄尔尼诺 k 波 r 波 蝙蝠 fm cm 波 几乎 所有 文章 都 必然 出现 相对 矛盾 冲突 这一 特点 根本
+再进一步 看 这种 特点 归纳 gre 文章 中 都 主线 副 线 明线 暗线 分辨 出 这种 联系 区别 应当 成为 阅读文章 后 基本 理解 佐证 标志
+东方 阅读 课堂 上 总结 套路 结构 分成 新老 观点 对比 型 问题 回答 型 现象 解释 型 结论 说明 型 对照 分析 起来 ets 手则 内容 准确的 几乎 完全一致 总结 套路 感 文章 结构 强调 必要 ets 判断 一篇 文章 是否 符合 gre 阅读文章 身份 重要 评价 标准
+根本 上 source
+finder 软件 职责 算法 找到 符合要求的 文章 套路 结构 入手 分析 文章 以不变应万变 教学 考试 中 基本 出发点
+二
+字数 枷锁 文章 题材
+二 字数 枷锁 文章 题材
+报告 中 验证 教学 理论 中 重要 背景
+the text features implemented in the source finder prototype were intended
+to allow users to screen source text for length content clarity density and
+level of argumentation length filtering is extremely important since copyright
+constraints dictate that the number of words in a reading
+comprehension passage must be less than of the total number of words in the
+source document from which the passage was extracted for ex le the source
+document for a word gre passage must include at least words
+source finder
+软件 判断 基于 文章 长度 内容 清晰性 密度 论证 程度 更 重要的 揭示 文章 长度 永远 架 ets 身上 枷锁 出于 版权 限制 ets 用于 实际 考试 文章 长度 最 只能 引用 ％ 原文 长度 这种 带 镣铐 跳舞 大量 文章 改写 重写 删节
+难 句子 理论 提出 正是 针对 这种 背景 深刻 理论 分析 传统 四六级 阅读 中 难句 感受 可能 还 不明显 突出 gre 阅读 中 恐怖 难句 难点 更是 很多 题目 产生 温床
+出于 字数 限制 ets gre 考试 中 自愿 被迫 使用 大量 改写 单位 句子 长度 难度 大大提高 gre 难句 长度 直接 堪比 一段 很多 句子 中 大量 插入 修饰 补充 说明 内容 整个 句子 主干 分割 支离破碎 句子 修改 后 部分 比例 严重 失衡 所有 引入 很多 特殊 倒装 结构 后 文中 难句 之难 ets 版 例证
+文章 题材 分类 报告 中 明确 写出 ets 五种 分类 source finder s content filter assigns each
+retrieved document to one of five different content categories humanities
+social sciences physical sciences biological sciences or none of the
+above 文学评论 社会 现象 自然 原理 生命科学 课堂 分类 几乎 完全 吻合
+软件 实际 测试 中 文学评论 类 文章 ％ 比例 source
+finder 判为 可能 合格 相比 三类 题材 文章 通过率 分别 ％ 单纯 题材 出发 文学评论 类 最 艰辛 成为 gre 阅读文章 题材 录用 材料 必须 严格 修改 加工
+ets 经验 考试 开发者 观点 区分 一篇 文学评论 是否 适合 gre 文章 尺度 最 难以 把握 这两点 理由 可能 部分 解释 近年 笔考 中 文学评论 题材 文章 数量 逐渐 减少 趋势
+三 名落孙山 文章 六宗 罪
+三 名落孙山 文章 六宗 罪
+软件 现 有缺陷的 环节 中 粗率 读出 gre 阅读文章 必然 不能 特点
+category description
+problematic reasoning the source contains argumentative reasoning but it
+might be difficult to translate into a passage as a result of one or more of the
+following problems too many interconnected argument threads to extract a single
+clear argument argument is too dispersed throughout the text to be worth the
+effort argument lacks clarity density or substance
+wrong genre the source does not provide a scholarly analysis includes
+documents that are primarily descriptive or expository as well as first person
+narratives memoirs interviews biographies and guidebooks
+inaccessible the source is too specialized too full of jargon too
+technical too abstract or too dependent on a close reading of another work
+such as a novel poem or film would not be accessible to the entire gre
+population
+inappropriate tone or style tone is too casual or too flip or author is
+too strongly opinionated
+topicality or datedness issues contains material that would quickly become
+dated
+sensitivity issues contains sensitive or inflammatory content
+on target the source provides the desired mix of analysis explanation at
+the desired tone with the desired level of accessibility and with the desired
+frequency i e length
+基本 缺陷 problematic reasoning wrong genre inaccessible inappropriate tone
+or style topicality or datedness issue sensitivity
+issues 六个 方面 论证 错误 包括 逻辑 主线 不清楚 论据 太 分散 论证 风格 不符 错误 种类 第一人称 叙述 回忆录 访谈 传记 指导 书籍 问题 所谓 inaccessible 指 文章 充满 过于 专业 内容 过多 术语 技术 名词 太 抽象 需要 课外 背景 不具有 背景 同学 理解 上 严重 障碍
+考生 觉得 gre 文章 风格 很 抽象 枯燥 其实 ets 这方面 严格 限制 标准的 尤其 公平化 原则 贯彻 上 真正 尽量 做到 general 面前 人人平等 topical dated 提出 考生 课外 补充 阅读 材料 时有 一点 指引 作用 大量 阅读 流行的 报纸 普通 杂志 难以 符合 gre 阅读 口味 当下 内容 不可能 出现 考场 文章 中 补充 阅读 材料 推荐 后 文中 给出 参考 敏感的 问题 煽动性 文字 素食主义者 动物 目前 权利 置疑 涉及 playboy 摄影 人物 特殊 教派 问题
+gre 选文 学术化 正规 性 议论性 特点 显露 无疑 特点 归纳 更好 理解 gre 文章 风格 提供 帮助 还 同学 课外阅读 材料 相关 合适 性 提供 标尺 应该 选取 nce 难度 形式 相仿 文章
+四 学术化 单词 关键字 列表
+四 学术化 单词 关键字 列表
+所有 gre 阅读文章 文体 都 议论文 一篇 议论文 source
+finder 检索 时 满足 量化 参数 指标 论文 中 明确 给出 一份 详细 关键词 表 一份 ets 计算机软件 专家 测试 后 得出 关键词 表 其实 阅读 老师 分析 后 引入 抽象 词 理论 最好 参考 材料
+以往 抽象 词 短期 突破 主要 考生 总结 积累 为主 权威 统计 更好 帮助 考生 议论文 学术化 词汇 给予 最 基本 把握 部分 词汇 应该 成为 课堂 上 详细 解释 重点 这部分 基础 词汇 重现 概率 最高的
+举例 说 paradox
+plausible controversial 重要 词汇 误解 已经 成为 考试 中 很多 题目 做错 元兄 approach hypothesis
+theory fact evidence confirm refute
+evaluate 词汇 概念 上 准确 把握 成为 做好 organization 题 写作 手法 主题 题 相关 题型 基本保障 考生 值得 花 时间 这份 词表 详细 研究 一遍 思通 见惯 词汇 仔细 思考 深层 含义
+删去 部分 很 常见 词汇 后 以下 给出 简化版 关键词 表 部分 关键词 成为 大家 准备 gre analytical writing 时 参考 语言
+source finder key word list
+according to accurate adapt adaptability adaptable adaptation
+adequate admittedly aggregate alternative analogous analogously analysis
+analyze approach approximate arbitrarily arbitrary arguably argue
+argument assume assumption balanced basis behavior belief cascading
+categorize cause characteristic commensurately compare comparison
+compatible competing complex complexity concede conceive conceivably
+conclude conclusion condition conditional conditionally consequence
+consequently consider consideration consistent consistently contrary in
+contrast controversy controversial converse conversely convincing
+convincingly corollary corrective correspondingly counteract
+counterproductive critical criticism criticize cumulative decidedly
+deduce deduction define definition demonstrably demonstrate design
+despite determination determine detrimental discernible discover discuss
+discussion disputable dispute distinct distinguish domain due to
+eliminate entail entity environment equally equivalence equivalent
+establish estimate evaluate evaluation event evidence examination
+examine except exception exhibit exhibition exist existential experience
+experiment explain explanation explicit exponential failure familiar
+feasible footnote granted guarantee hence hypothesis hypothesize
+hypothetical idea identical illogical impact implication implicit
+implies imply incompatible inconsistent increase in addition to in fact
+in order to in particular in response to in the guise of indeed indicates
+indisputable indisputably induce induction inextricably infeasible infer
+inform insight insightful instability instead intangible intensify
+intensified interpret interpretation intractable investigate
+investigation justification justify knowledge likelihood likely
+limitation limited logical magnitude matched maximize maximum measure
+measurement method minimize minimum mitigate model moreover multiple
+nearly necessary negative negatively negligible nevertheless numerical
+notable notwithstanding novel observation observe offset on the other
+hand optimum otherwise ostensibly outweigh overestimate paradigm
+particular particularly parameter pattern penultimate percent percentage
+permanently pertinent phase phenomenon positive positively possibility
+possible possibly potentially predict previously primarily primary
+probability probable probably problem problematic process propensity
+proves rationale reason reasoning recently redesign reduce redundant
+regardless of relation relative relatively reliability require
+requirement requires research respective respectively result reveal
+rigorous rigorously riskier salient science severe severity
+significantly similarly simultaneous since specific specifically
+specified specify speculate speculative stable stability still stipulate
+strengthen strictly structure structured study subsequent subsequently
+substantially success successive sufficient sufficiently suggest
+summarize suppose supposition susceptibility susceptible systemic
+tangible technique temporarily theoretical theories theory therefore
+thus tractable tradeoff traditional truth ultimately unconditional
+undeniably underestimate understand understanding undoubtedly unfamiliar
+uniformly unique unless unmatched unquestionably unstable unusual valid
+validate validity variance variation weaken weigh
+yield 五 难 句子 罪状
+五 难 句子 罪状
+gre 中 难 句子 不是 阅读 老师 渲染 出来 考生 实践 检验 体会 出来 烦难 长句 复合句 复杂 修饰句 很 容易 成为 考试 题目 集中 重点
+难句 概念 论文 中 给予 统计学 上 支持 佐证
+as the data indicate there is a wide disparity between the feature values
+calculated in the original sources and in the passages that were eventually
+developed from those sources for ex le the average sentence length of the
+five original sources is words compared with words for the
+corresponding gre passages similarly the average type token ratio for the five
+sources is compared with for the corresponding gre passages
+as noted earlier the sourcefinder feature labeled uniqwordperword is a
+measure of the size of the vocabulary used in a given document this feature is
+also called type token ratio because it is a ratio of the total number of word
+types or unique words in a document to the total number of word tokens in the
+document youmans the type token ratio calculated for a particular
+document can range from in the case of all unique words to n where n is
+the total number of words in the document certain word types e g words
+known to the information retrieval community as stop words including the and
+of occur relatively more frequently than so called content words
+句子 长度 差异 比较 容易 理解 第二个 参数 type token
+ratio 指 全文 中 独特 单词 占 总 文字 字数 比例 语言学 专家 研究 结论 句子 文章 中 独特 单词 专业术语 复杂 内容 更 最后 导致 全文 理解 困难 度 提高
+gre 文章 原材料 加工 改写 后 基本 特点 句子 更长 更难 理解 难句 能力 往往 征服 gre 阅读 基本功 强调 提炼 句子 主体 词 工作 有效 针对 type token
+ratio 参数 提示 必要 能力 考生 必须 具有 再 充满 学术 专业名词 长 句子 中 提出 理论 关键词 一派 观点 区别性 特点 六 课外阅读 材料 推荐
+六 课外阅读 材料 推荐
+勤奋的 考生 关心 课下 阅读 文字 材料 提高 gre 考试 能力 简单 读 普通 报纸杂志 shanghai star china
+daily 收获 比较 有限 最 根本原因 文字 中读 不出 最 关键 tension 感 相反 一种 放松 阅读 课堂 上 推荐 gmat lsat 等同 类型 风格 全真 试题 之外 参考 论文 中 给出 部分 研究 时 采用 原材料 来源 推荐 一下 材料
+这部分 期刊 gre 阅读 理解 提高 比较 专业对口 适合 泛读 材料
+african american review social sciences some humanities
+american journal of economics and sociology social sciences
+american scholar humanities
+art journal humanities
+astronomy physical sciences
+bioscience biological sciences
+black american literature forum humanities
+business horizons business
+commentary social sciences
+discover biological sciences and physical sciences
+feminist studies social sciences some humanities
+journal of american ethnic history social sciences
+journal of black studies social sciences some humanities
+journal of social history social sciences
+the nation social sciences
+science news biological sciences and physical sciences
+scientific american biological sciences and physical sciences
+sloan management review business
+smithsonian social sciences biological sciences and physical
+sciences
+technology review biological sciences and physical sciences
+wilson quarterly social sciences
+women s review of books humanities
+很多 期刊 学校 图书馆 中 找到 考生 课外 泛读 长期 积累 提高 阅读 根本 能力 途径 七 结论
+七 结论
+纵观 整个 论文 大量 内容 很多 新东方 现有 阅读 中 研究 理论 做 充分 佐证 以后 教学 工作 中 探索 方向 做出 一定 指引 作用 主要 集中 文章 套路 风格 议论文 特色 关键词 把握 阅读 基本 能力 课外 参考资料 多方面
+博弈 基本概念 对手 行为 做出 最合适 反映 其实 考试 培训 某种程度 上 一种 博弈
+资料 帮助 站 ets 立场 了解 对手 详细信息 约束 无疑 考试 进一步 深入研究 大有裨益 相信 新东方 老师 一定 挥洒 智慧 汗水 探索 进行 到底 nbsp

@@ -1,0 +1,9 @@
+通信 信道 信道容量 communication channel channel capacity
+通信 信道 communication channel 数据传输 通路 计算机网络 中 信道 分为 物理 信道 逻辑 信道 物理 信道 指 用于 传输数据 信号 物理 通路 传输 介质 通信 设备 组成 逻辑 信道 指在 物理 信道 基础 上 发送 接收 数据信号 双方 中间 结点 实现 逻辑联系 由此 传输数据 信号 形成 逻辑 通路
+逻辑 信道 连接 无 连接 物理 信道 还 传输 介质 不同 分为 有线 信道 无线 信道 传输数据 类型 不同 分为 数字 信道 模拟 信道
+信道容量 channel capacity 指 信道 传输 信息 最大 能力 数字 信道 单位 时间 传输 最大 二进制位 比特 bit 数来 表示 模拟 信道 信道 带宽 表示 信道容量 大小 还 受 信道 质量 使用 时间 影响 信道 质量 较差 时 实际 传输速率 降低
+二 模拟 数据通信 数字 数据通信 analog data communication digital data communication
+模拟 数据 数字 数据
+数据 分为 模拟 数据 数字 数据 两大类
+模拟 数据 analog data 传感器 采集 得到 连续 变化 值 温度 压力 目前 电话 无线电 电视广播 中 声音 图像 数字 数据 digital data 模拟 数据 量化 后 得到 离散 值 计算机 中 二进制 代码 表示 字符 图形 音频 视频 数据
+目前 ascii 美国 信息 交换 标准 码 american standard code for information interchange 已为 iso 国际标准化组织 ccitt 国际 电报 电话 咨询 委员会 采纳 成为 国际 通用的 信息 交换 标准 代码 使用 位 二进制 数来 表示 英文字母 数字 标点 控制 符号 图形 音频 视频 数据 分别 采用 多种 编码 格式

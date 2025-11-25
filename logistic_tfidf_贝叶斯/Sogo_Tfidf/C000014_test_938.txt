@@ -1,0 +1,32 @@
+足彩 进球彩 期 调查
+上期
+本期
+下期
+开售
+停售
+卡利亚
+评
+国米
+评
+切沃
+评
+佛罗伦
+评
+恩波利
+评
+阿斯科
+评
+拉齐奥
+评
+帕尔玛
+评
+ac 米兰
+评
+罗马
+评
+雷吉纳
+评
+尤文
+评
+进入 评论
+var newwin null function winopen url if newwin newwin closed newwin loadwin url win poll else newwin focus function loadwin url name width height var str scrollbars resizable location height height innerheight height width width innerwidth width if window screen var ah screen availheight var aw screen availwidth var xc aw width var yc ah height str left xc screenx xc str top yc screeny yc return window open url name str

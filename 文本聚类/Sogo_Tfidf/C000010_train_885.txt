@@ -1,0 +1,5 @@
+文 snail
+近日 amd 更新 处理器 路线图 资料 涉及 amd 未来 四 核心 处理器 计划 路线图 显示 amd 第二季度 推出 首颗 四 核心 opteron 处理器
+一颗 代号 deerhound nm 产品 采用 针 socket f 接口 支持 双通道 内存 registered ddr 内存 标准 deerhound 还 采用 共享 二级缓存 架构
+这份 路线图 amd 不会 推出 四 核心 桌面处理器 第一季度 代号 greyhound 四 核心 桌面处理器 正式 亮相 采用 改良 架构 可能 使用 am 接口 支持 ddr ddr 同样 采用 共享 二级缓存 架构 使用 hyper transport 标准
+中旬 amd 还 推出 第二代 四 核心 opteron 代号 zamora 支持 fb dimm 内存 hyper transport 标准 还 加入 共享 三级 缓存 架构

@@ -1,0 +1,2 @@
+所谓 wap wireless applicationprotocol 无线 应用 协议 一项 全球性 网络通信 协议 wap 使 移动 internet 通行 标准 目标 internet 丰富 信息 先进 业务 引入 移动电话 无线 终端 之中
+wap 定义 通用的 平台 目前 internet 网上 html 语言 信息 转换成 wml wireless markup language 描述 信息 显示 移动电话 显示屏 上 wap 只 要求 移动电话 wap 代理服务器 支持 不要求 现有 移动 通信 网络协议 做 改动 广泛 运用 gsm cdma tdma g 多种 网络

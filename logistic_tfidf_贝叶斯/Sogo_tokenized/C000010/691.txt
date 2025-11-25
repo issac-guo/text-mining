@@ -1,0 +1,25 @@
+cnet 科技 资讯网 国际 报道 sun 公司 计划 更改 授权 java runtime environment 更 容易 执行 linux 上
+sun 高层 记者会 中 表示 公司 本月 稍后 javaone 会议 上 宣布 这项 变更 至少 一项 开放 源代码 行动
+公司 java 平台 集团 副总 laurie
+tolson 表示 sun 修改 java 授权 条件 更嘉惠 开放 源代码 操作系统 特别 linux opensolaris
+变更 影响 执行 java 应用程序 必须 java runtime environment jre jre 通常 未 包含 操作系统 内 需要 另行 下载
+说 用意 发行者 开发 员熟 java runtime 搭配 操作系统 服务 取向 架构 整合 平台 营销 副总 joe
+keller 称 这项 改变 jre 备妥 jre already included
+外界 早已 多次 呼吁 sun 提供 开放 源代码 java 支持者 认为 此举 促进 更 创新的 开放 源代码 软件开发
+公司 拒绝 正式 开放 所有 java 软件 源代码 已 大幅 改变 java 相关 开发 程序 修改 授权 条件 开发 员 更 容易 看到 java 源代码
+sun java 开发 平台 工程 资深 副总 jeff jackson 表示 公司 可能 会 javaone 开放 部分 java enterprise
+system 源代码
+去年 公司 曾 透露 最终 免费 提供 这套 服务器软件 jackson 说 目前 公司 正在 检查 每个 部位
+一项 可能 月 中 宣布 行动 涵盖 java platform enterprise edition
+高层 表示 sun 计划 javaone 推出 java ee 软件 开发工具 组
+java ee 这项 服务器软件 标准 上周 才 最新 一次 升级 作用 简化 java 服务器应用程序 编写
+java
+ee 制作 sun 甲骨文 共同 领导 委员会 反映 出 sun 有意 仿效 开放 源代码 开发 过程 keller 说 整个 开发计划 完全 java 开发人员 社区 合作
+sun 一项 源代码 分享 相关 计划 去年 javaone 宣布 glassfish 计划 目标 开发 一种 java ee
+标准的 java 应用 服务器软件 标准 采 开放 源代码 授权
+bea
+systems 甲骨文 jboss sap 代表 均 表示 公司 正 新 标准 构建 java 服务器软件 相关 产品 预定 今年 明年 推出
+java ee 软件 支持 enterprise java beans
+标准 可简化 java 程序 存取 信息 编写 执行 系统 程序
+java ee 改变 加速 网络 开发 催生 更 网络服务 sun 高层 指出 java ee
+软件 包含 使用 ajax 网络 开发技术 建立 网络应用 程序 预建 元件

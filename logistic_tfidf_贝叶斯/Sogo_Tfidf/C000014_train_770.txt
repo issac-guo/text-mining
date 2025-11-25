@@ -1,0 +1,573 @@
+nbsp 胜平负 a 期
+玩法 名
+胜平负 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+佛罗伦 雷吉纳
+nbsp nbsp nbsp nbsp
+场
+国 nbsp 米 锡耶纳
+nbsp nbsp nbsp nbsp
+场
+阿斯科 拉齐奥
+nbsp nbsp nbsp nbsp
+场
+莱 nbsp 切 切 nbsp 沃
+nbsp nbsp nbsp nbsp
+场
+利沃诺 桑 nbsp 普
+nbsp nbsp nbsp nbsp
+场
+梅西纳 恩波利
+nbsp nbsp nbsp nbsp
+场
+帕尔玛 ac 米兰
+nbsp nbsp nbsp nbsp
+场
+乌迪内 卡利亚
+nbsp nbsp nbsp nbsp
+净 销售额
+应派 奖金
+胜平负 b 期
+玩法 名
+胜平负 b
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+维 nbsp 拉 桑德兰
+nbsp nbsp nbsp nbsp
+场
+布莱克 曼 nbsp 城
+nbsp nbsp nbsp nbsp
+场
+博尔顿 伯明翰
+nbsp nbsp nbsp nbsp
+场
+埃弗顿 西布朗
+nbsp nbsp nbsp nbsp
+场
+富勒姆 米德尔
+nbsp nbsp nbsp nbsp
+场
+纽 卡斯 切尔西
+nbsp nbsp nbsp nbsp
+场
+朴茨 茅 利物浦
+nbsp nbsp nbsp nbsp
+场
+西汉姆 热 nbsp 刺
+nbsp nbsp nbsp nbsp
+净 销售额
+应派 奖金
+胜平负 c 期
+玩法 名
+胜平负 c
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+加尔斯 佐 加顿
+nbsp nbsp nbsp nbsp
+场
+加费莱 奥斯达
+nbsp nbsp nbsp nbsp
+场
+卡尔马 哈马
+nbsp nbsp nbsp nbsp
+场
+贝蒂斯 马洛卡
+nbsp nbsp nbsp nbsp
+场
+萨拉戈 阿拉维
+nbsp nbsp nbsp nbsp
+场
+社 nbsp 会 塞尔塔
+nbsp nbsp nbsp nbsp
+场
+赫塔菲 卡迪斯
+nbsp nbsp nbsp nbsp
+场
+桑坦德 奥萨苏
+nbsp nbsp nbsp nbsp
+净 销售额
+应派 奖金
+胜平负 d 期
+玩法 名
+胜平负 d
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+布 nbsp 兰 斯塔贝
+nbsp nbsp nbsp nbsp
+场
+费德列 瓦勒伦
+nbsp nbsp nbsp nbsp
+场
+利 nbsp 恩 特罗姆
+nbsp nbsp nbsp nbsp
+场
+奥德格 汉 nbsp 坎
+nbsp nbsp nbsp nbsp
+场
+罗森博 桑德菲
+nbsp nbsp nbsp nbsp
+场
+埃因霍 阿贾克
+nbsp nbsp nbsp nbsp
+场
+皇 nbsp 马 维拉利
+nbsp nbsp nbsp nbsp
+场
+拉 nbsp 科 毕尔巴
+nbsp nbsp nbsp nbsp
+净 销售额
+应派 奖金
+胜平负 e 期
+玩法 名
+胜平负 e
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+费雷拉 本菲卡
+nbsp nbsp nbsp nbsp
+场
+科英布 马里 迪
+nbsp nbsp nbsp nbsp
+场
+吉维森 比兰尼
+nbsp nbsp nbsp nbsp
+场
+里斯本 布拉加
+nbsp nbsp nbsp nbsp
+场
+雷利亚 里奥
+nbsp nbsp nbsp nbsp
+场
+佩纳菲 纳瓦尔
+nbsp nbsp nbsp nbsp
+场
+吉马雷 阿马多
+nbsp nbsp nbsp nbsp
+净 销售额
+应派 奖金
+盘单 双数 a 期
+玩法 名
+盘单 双数 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+佛罗伦 雷吉纳
+nbsp 上单 nbsp
+场
+国 nbsp 米 锡耶纳
+nbsp 下双 nbsp
+场
+阿斯科 拉齐奥
+nbsp 上单 nbsp
+场
+莱 nbsp 切 切 nbsp 沃
+nbsp 下双 nbsp
+场
+利沃诺 桑 nbsp 普
+nbsp 下双 nbsp
+场
+梅西纳 恩波利
+nbsp 上单 nbsp
+场
+帕尔玛 ac 米兰
+nbsp 上单 nbsp
+场
+乌迪内 卡利亚
+nbsp 下双 nbsp
+净 销售额
+应派 奖金
+盘单 双数 b 期
+玩法 名
+盘单 双数 b
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+维 nbsp 拉 桑德兰
+nbsp 上单 nbsp
+场
+布莱克 曼 nbsp 城
+nbsp 下双 nbsp
+场
+博尔顿 伯明翰
+nbsp 下单 nbsp
+场
+埃弗顿 西布朗
+nbsp 上 双 nbsp
+场
+富勒姆 米德尔
+nbsp 下单 nbsp
+场
+纽 卡斯 切尔西
+nbsp 下单 nbsp
+场
+朴茨 茅 利物浦
+nbsp 上 双 nbsp
+场
+西汉姆 热 nbsp 刺
+nbsp 上单 nbsp
+净 销售额
+应派 奖金
+盘单 双数 c 期
+玩法 名
+盘单 双数 c
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+加尔斯 佐 加顿
+nbsp 下双 nbsp
+场
+加费莱 奥斯达
+nbsp 下单 nbsp
+场
+卡尔马 哈马
+nbsp 上单 nbsp
+场
+贝蒂斯 马洛卡
+nbsp 上单 nbsp
+场
+萨拉戈 阿拉维
+nbsp 上单 nbsp
+场
+社 nbsp 会 塞尔塔
+nbsp 上 双 nbsp
+场
+赫塔菲 卡迪斯
+nbsp 上 双 nbsp
+场
+桑坦德 奥萨苏
+nbsp 上单 nbsp
+净 销售额
+应派 奖金
+盘单 双数 d 期
+玩法 名
+盘单 双数 d
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+布 nbsp 兰 斯塔贝
+nbsp 上 双 nbsp
+场
+费德列 瓦勒伦
+nbsp 上单 nbsp
+场
+利 nbsp 恩 特罗姆
+nbsp 上 双 nbsp
+场
+奥德格 汉 nbsp 坎
+nbsp 上单 nbsp
+场
+罗森博 桑德菲
+nbsp 上 双 nbsp
+场
+埃因霍 阿贾克
+nbsp 上单 nbsp
+场
+皇 nbsp 马 维拉利
+nbsp 上 双 nbsp
+场
+拉 nbsp 科 毕尔巴
+nbsp 上单 nbsp
+净 销售额
+应派 奖金
+盘单 双数 e 期
+玩法 名
+盘单 双数 e
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+费雷拉 本菲卡
+nbsp 上 双 nbsp
+场
+科英布 马里 迪
+nbsp 上 双 nbsp
+场
+吉维森 比兰尼
+nbsp 下单 nbsp
+场
+里斯本 布拉加
+nbsp 下单 nbsp
+场
+雷利亚 里奥
+nbsp 上单 nbsp
+场
+佩纳菲 纳瓦尔
+nbsp 下单 nbsp
+场
+吉马雷 阿马多
+nbsp 下单 nbsp
+净 销售额
+应派 奖金
+单场 比分 a 期
+玩法 名
+单场 比分 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+佛罗伦 雷吉纳
+nbsp
+场
+国 nbsp 米 锡耶纳
+nbsp
+场
+阿斯科 拉齐奥
+nbsp
+场
+莱 nbsp 切 切 nbsp 沃
+nbsp
+场
+利沃诺 桑 nbsp 普
+nbsp
+场
+梅西纳 恩波利
+nbsp
+场
+帕尔玛 ac 米兰
+nbsp
+场
+乌迪内 卡利亚
+nbsp
+净 销售额
+应派 奖金
+单场 比分 b 期
+玩法 名
+单场 比分 b
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+维 nbsp 拉 桑德兰
+nbsp
+场
+布莱克 曼 nbsp 城
+nbsp
+场
+博尔顿 伯明翰
+nbsp
+场
+埃弗顿 西布朗
+nbsp
+场
+富勒姆 米德尔
+nbsp
+场
+纽 卡斯 切尔西
+nbsp
+场
+朴茨 茅 利物浦
+nbsp
+场
+西汉姆 热 nbsp 刺
+nbsp
+净 销售额
+应派 奖金
+单场 比分 c 期
+玩法 名
+单场 比分 c
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+加尔斯 佐 加顿
+nbsp
+场
+加费莱 奥斯达
+nbsp
+场
+卡尔马 哈马
+nbsp
+场
+贝蒂斯 马洛卡
+nbsp
+场
+萨拉戈 阿拉维
+nbsp
+场
+社 nbsp 会 塞尔塔
+nbsp
+场
+赫塔菲 卡迪斯
+nbsp
+场
+桑坦德 奥萨苏
+nbsp
+净 销售额
+应派 奖金
+单场 比分 d 期
+玩法 名
+单场 比分 d
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+布 nbsp 兰 斯塔贝
+nbsp
+场
+费德列 瓦勒伦
+nbsp
+场
+利 nbsp 恩 特罗姆
+nbsp
+场
+奥德格 汉 nbsp 坎
+nbsp
+场
+罗森博 桑德菲
+nbsp
+场
+埃因霍 阿贾克
+nbsp
+场
+皇 nbsp 马 维拉利
+nbsp
+场
+拉 nbsp 科 毕尔巴
+nbsp
+净 销售额
+应派 奖金
+单场 比分 e 期
+玩法 名
+单场 比分 e
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+费雷拉 本菲卡
+nbsp
+场
+科英布 马里 迪
+nbsp
+场
+吉维森 比兰尼
+nbsp
+场
+里斯本 布拉加
+nbsp
+场
+雷利亚 里奥
+nbsp
+场
+佩纳菲 纳瓦尔
+nbsp
+场
+吉马雷 阿马多
+nbsp
+净 销售额
+应派 奖金
+nbsp

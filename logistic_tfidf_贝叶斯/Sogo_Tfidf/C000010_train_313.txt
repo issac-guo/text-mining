@@ -1,0 +1,6 @@
+enet 硅谷动力 消息 本周一 emc 公司 宣布 中型企业 更 自主权 进一步 推动 clariion 产品 销售 计划 推出 一款 新 clariion 存储 设计 产品 这种 产品 基于 新 架构 开发 生产
+emc 公司 新 clariion ultrascale 设计 风格 增加 gbps 光纤 通道 技术 端 端的 支持 允许 用户 g g 驱动器 上 不同 速度 容量 进行 多路 存储 clariion ultrascale 架构 还 包括 emc 公司 虚拟 lun 技术 使 数据 不同 类型 驱动器 上 移动
+emc 计划 推出 三款 新 中端 存储 产品 clariion cx cx cx 加州 pund it 组织 分析师 charles king 称 三款 产品 推出 emc 不同 企业 用户 提供 三种 风格各异 产品 不是 简单 高端 大型 模式
+三种 产品 价格 分别 万 美元
+emc 还 改善 产品 易用性 生产 磁盘 替代 工具 引导 用户 替代 驱动器 动力 降温 风扇 emc 相信 推出 新 产品 clariion 系列产品 销售 注入 新 活力
+今年 第一季度 用户 期望 新 产品 推出 emc 中级 存储 产品销售 显得 很 疲软

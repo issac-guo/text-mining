@@ -1,0 +1,99 @@
+nbsp nbsp nbsp nbsp 中国 纺织 流通 协会 数据 统计 以下 数据 不含 聚酯切片 月份 全国 生产 化学纤维 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 生产 化学纤维 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 销售 化学纤维 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 销售 化学纤维 吨 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月末 全国 库存 化学纤维 吨 月份 减少 吨 下降 幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 化学纤维 产销率 月份 增长 百分点 月份 增长 百分点 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 月份 全国 化学纤维 累计 产销率 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 月份 全国 化学纤维 库存 水平 月份 下降 百分点 月份 增长 百分点 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 涤纶 短纤维
+nbsp nbsp nbsp nbsp 中国 纺织 流通 协会 数据 统计 月份 全国 生产 涤纶 短纤维 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 生产 涤纶 短纤维 吨 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 销售 涤纶 短纤维 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 销售 涤纶 短纤维 吨 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月末 全国 库存 涤纶 短纤维 吨 月份 减少 吨 下降 幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 涤纶 短纤维 产销率 月份 增长 百分点 月份 增长 百分点 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 月份 全国 涤纶 短纤维 累计 产销率 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 月份 全国 涤纶 短纤维 库存 水平 月份 下降 百分点 月份 下降 百分点 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 二 涤纶 长丝
+nbsp nbsp nbsp nbsp 中国 纺织 流通 协会 数据 统计 月份 全国 生产 涤纶 长丝 吨 月份 增加 吨 增长幅度 月份 减少 吨 下降 幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 生产 涤纶 长丝 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 销售 涤纶 长丝 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 销售 涤纶 长丝 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月末 全国 库存 涤纶 长丝 吨 月份 减少 吨 下降 幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 涤纶 长丝 产销率 月份 增长 百分点 月份 增长 百分点 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 月份 全国 涤纶 长丝 累计 产销率 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 月份 全国 涤纶 长丝 库存 水平 月份 下降 百分点 月份 增长 百分点 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 三 腈纶 纤维
+nbsp nbsp nbsp nbsp 腈纶 短纤维
+nbsp nbsp nbsp nbsp 中国 纺织 流通 协会 数据 统计 月份 全国 生产 腈纶 短纤维 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 生产 腈纶 短纤维 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 销售 腈纶 短纤维 吨 月份 增加 吨 增长幅度 月份 减少 吨 下降 幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 销售 腈纶 短纤维 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月末 全国 库存 腈纶 短纤维 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 腈纶 短纤维 产销率 月份 下降 百分点 月份 下降 百分点 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 月份 全国 腈纶 短纤维 累计 率为 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 月份 全国 腈纶 短纤维 库存 水平 月份 增长 百分点 月份 增长 百分点 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 腈纶 毛条
+nbsp nbsp nbsp nbsp 中国 纺织 流通 协会 数据 统计 月份 全国 生产 腈纶 毛条 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降
+nbsp nbsp nbsp nbsp 月份 全国 累计 生产 腈纶 毛条 吨 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 销售 腈纶 毛条 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 销售 腈纶 毛条 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 库存 腈纶 毛条 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 腈纶 毛条 产销率 月份 增长 百分点 月份 增长 百分点 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 月份 全国 腈纶 毛条 累计 产销率 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 月份 全国 腈纶 毛条 库存 水平 月份 下降 百分点 月份 增长 百分点 去年同期 百分点
+nbsp nbsp nbsp nbsp 四 粘胶 短纤维
+nbsp nbsp nbsp nbsp 中国 纺织 流通 协会 数据 统计 月份 全国 生产 粘胶 短纤维 吨 月份 减少 吨 下降 幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 生产 粘胶 短纤维 吨 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 销售 粘胶 短纤维 吨 月份 增加 吨 增长幅度 月份 减少 吨 下降 幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 销售 粘胶 短纤维 吨 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 粘胶 短纤维 库存量 吨 月份 减少 吨 下降 幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 粘胶 短纤维 产销率 月份 增长 百分点 月份 下降 百分点 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 月份 全国 粘胶 短纤维 累计 产销率 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 月份 全国 粘胶 短纤维 库存 水平 月份 下降 百分点 月份 增长 百分点 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 五 粘胶 长丝
+nbsp nbsp nbsp nbsp 中国 纺织 流通 协会 数据 统计 月份 全国 生产 粘胶 长丝 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 生产 粘胶 长丝 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 销售 粘胶 长丝 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 销售 粘胶 长丝 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 库存 粘胶 长丝 吨 月份 减少 吨 下降 幅度 月份 减少 吨 下降 幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 粘胶 长丝 产销率 月份 下降 百分点 月份 增长 百分点 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 月份 全国 粘胶 长丝 累计 产销率 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 月份 全国 粘胶 长丝 库存 水平 月份 下降 百分点 月份 下降 百分点 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 六 锦纶 长丝
+nbsp nbsp nbsp nbsp 中国 纺织 流通 协会 数据 统计 月份 全国 生产 锦纶 长丝 吨 月份 减少 吨 下降 幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 生产 锦纶 长丝 吨 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 销售 锦纶 长丝 吨 月份 减少 吨 下降 幅度 月份 减少 吨 下降 幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 销售 锦纶 长丝 吨 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月末 全国 库存 锦纶 长丝 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 锦纶 长丝 产销率 月份 下降 百分点 月份 下降 百分点 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 月份 全国 锦纶 长丝 累计 产销率 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 月份 全国 锦纶 长丝 库存 水平 月份 增长 百分点 月份 增长 百分点 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 七 维纶 纤维
+nbsp nbsp nbsp nbsp 中国 纺织 流通 协会 数据 统计 月份 全国 生产 维纶 纤维 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 生产 维纶 纤维 吨 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 销售 维纶 纤维 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 销售 维纶 纤维 吨 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月末 全国 库存 维纶 纤维 吨 月份 增加 吨 增长幅度 月份 减少 吨 下降 幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 维纶 纤维 产销率 月份 下降 百分点 月份 增长 百分点 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 月份 全国 维纶 纤维 累计 产销率 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 月份 全国 维纶 纤维 库存 水平 月份 下降 百分点 月份 下降 百分点 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 八 丙纶 纤维
+nbsp nbsp nbsp nbsp 中国 纺织 流通 协会 数据 统计 月份 全国 生产 丙纶 纤维 吨 月份 增加 吨 增长幅度 月份 减少 吨 下降 幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 生产 丙纶 纤维 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 销售 丙纶 纤维 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 销售 丙纶 纤维 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 库存 丙纶 纤维 吨 月份 减少 吨 下降 幅度 月份 减少 吨 下降 幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 丙纶 纤维 产销率 月份 增长 百分点 月份 增长 百分点 去年同期 百分点
+nbsp nbsp nbsp nbsp 月份 全国 丙纶 纤维 累计 产销率 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 月份 全国 丙纶 纤维 库存 水平 月份 下降 百分点 月份 下降 百分点 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 九 聚酯切片
+nbsp nbsp nbsp nbsp 中国 纺织 流通 协会 数据 统计 月份 全国 生产 聚酯切片 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 生产 聚酯切片 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月份 全国 销售 聚酯切片 吨 月份 增加 吨 增长幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 累计 销售 聚酯切片 吨 去年同期 减少 吨 下降 幅度
+nbsp nbsp nbsp nbsp 月末 全国 库存 聚酯切片 吨 月份 减少 吨 下降 幅度 月份 增加 吨 增长幅度 去年同期 增加 吨 增长幅度
+nbsp nbsp nbsp nbsp 月份 全国 聚酯切片 产销率 月份 增长 百分点 月份 增长 百分点 去年同期 增长 百分点
+nbsp nbsp nbsp nbsp 月份 全国 聚酯切片 累计 产销率 去年同期 下降 百分点
+nbsp nbsp nbsp nbsp 月份 全国 聚酯切片 库存 水平 月份 下降 百分点 月份 增长 百分点 去年同期 增长 百分点

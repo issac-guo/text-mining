@@ -1,0 +1,14 @@
+cnet 科技 资讯网 国际 报道 一份 新 分析报告 称 windows vista 中新 安全 功能 很大 程度 上 消除 用户 运行 独立 反间谍 件 防火墙 软件 需要
+yankee 集团 本周一 发布 一份 报告 中说 vista 不仅仅 提高 用户 安全性 还 会 亿美元 windows 安全 产品 市场 产生 极大 影响
+集团 分析师 安德鲁 报告 中说 预计 vista 会 使 反间谍 件 桌面 防火墙 软件 大幅度 萎缩
+yankee 集团 称 vista 不会 反病毒 软件 市场 产生 影响 vista 中 不包含 反病毒 功能
+微软 计划 下个月 销售 windows live onecare 反病毒 软件
+安全软件 市场 影响 取决于 vista 功能 安德鲁 相信 windows defender 改进 后 windows firewall 能够 满足 大多数 用户 需求
+接受 采访 时说 bitlocker 硬盘 加密 功能 管理 设备 工具 只能 满足 部分 用户 需求
+安德鲁 说 小企业 可能 发现 微软 硬盘 加密 设备 管理 功能 足够 好 大 企业 需要 更 管理 功能 第三方 厂商 提供 空间
+表示 功能 上 vista 部分 重迭 重视 可管理性 可伸缩性 产品 仍然 会 受到 欢迎
+微软 削减 vista 部分 功能 安全 功能 却 几乎 没有 受到 影响 yankee 集团 预计 危急 安全 缺陷 数量 减少 安全 缺陷 影响 小得多
+安德鲁 警告 称 vista 中 变化 会 减少 大多数 用户 面临 危险 意味着 vista 升级 不是 一件 容易的 事儿
+说 vista 会 大幅度提高 windows 用户 安全性 执行 可用性 方面 会 遭遇 困难
+用户 带来 困难的 包括 user account control 能够 用户 以较 低 权限 运行 windows 目的 阻止 恶意软件 感染 windows pc
+yankee 集团 建议 企业 用户 之后 再 升级 vista 在此之前 应当 继续 运行 windows xp sp

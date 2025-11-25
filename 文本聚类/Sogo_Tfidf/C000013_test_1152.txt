@@ -1,0 +1,20 @@
+曾经 超市 购买 过像 枸杞 菊花 药材 专人 解释 药材 人才 需要 服用 知道 解释 是否 科学 请 参与 法制晚报 搜狐 健康 共同 推出 超市 药材 购买 存在 问题 小 调查
+超市 购买 药材 饮片 小 调查
+超市 里 购买 决明子 枸杞 菊花 药材 经历
+没有
+购买 药材
+烹调 泡茶
+购买 药材 包装
+散装 含 超市 自行 包装
+包装 品牌 货
+购买 药材 用法 用量 禁忌的 说明
+没有
+没注意
+认为 是否 需要 说明
+需要 不需要
+无所谓
+本人 了解 药材 适应 人群
+了解 不了解
+知道 药材 剂量 用法 不当 会 身体 有害
+知道 不知道
+var newwin null function winopen url if newwin newwin closed newwin loadwin url win poll else newwin focus function loadwin url name width height var str scrollbars resizable location height height innerheight height width width innerwidth width if window screen var ah screen availheight var aw screen availwidth var xc aw width var yc ah height str left xc screenx xc str top yc screeny yc return window open url name str

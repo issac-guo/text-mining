@@ -1,0 +1,20 @@
+北京 上海 广州 大城市 生活 一群 年轻人 来自 中 小城镇 却 没有 所在地 户口 受过 高中 中专 职业高中 以上 教育 大部分 专科 以上学历 收入 不高 却 依然 坚守 大城市 称为 普通 城市 流动 知青
+看待 普通 城市 流动 知青
+认为 流动 知青 群体 产生 最重要 原因
+社会 流动 加剧
+大学生 分配制度 取消 大学 扩招
+个人 自由选择 空间 增大
+国人 思想观念 开放
+认为 流动 知青 社会 地位
+现在 不高 肯定 会 越来越 好
+群体 很难 成为 社会 主流
+比上不足 比下 馀
+无法 作 整体 估计 每个 人 未来 不一样
+是否 愿意 改变 生活状况 成为 流动 知青
+很 羡慕 机会 愿意 尝试
+佩服 拼搏精神 不会 加入
+不值得 在家 安稳 生活
+不愿意 别无选择
+var newwin null function winopen url if newwin newwin closed newwin loadwin url win poll else newwin focus function loadwin url name width height var str scrollbars resizable location height height innerheight height width width innerwidth width if window screen var ah screen availheight var aw screen availwidth var xc aw width var yc ah height str left xc screenx xc str top yc screeny yc return window open url name str
+nbsp nbsp 本次 调查 中国青年报 委托 搜狐 文化频道 进行 调查结果 登载 中国青年报 上
+多谢 网友 投票

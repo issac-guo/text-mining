@@ -1,0 +1,5 @@
+海外 报道 微软 表示 于本周 二 发布 三个 已 发现 安全 漏洞补丁
+三个 已 发现 安全漏洞 中 两个 会 影响 windows 系统 正常 运行 涉及 微软 exchange 邮件 服务器软件 安装 exchange 补丁 后 有效 减少 邮件地址 欺诈 行为
+微软 还 发布 windows 恶意软件 清除 工具 升级版 还 极 可能 发布 一项 ie 浏览器 升级
+最近 一段时间 业界 人士 指出 ie 存在 数个 漏洞
+微软 月 安全 公告 微软 网站 提供 手动 下载 公司 自动 升级 服务程序 发放 用户 机器 中 自动 升级 服务 包括 microsoft update windows update windows server update services software update services

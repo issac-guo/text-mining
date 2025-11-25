@@ -1,0 +1,58 @@
+染 烫发 小 调查
+年龄
+　 　 　 　
+以上
+nbsp
+性别
+女 　 　 男
+nbsp
+一年 中会染 几次 发
+次 　 　 次 　 　 次 　 　 次
+次 　 　 次 　 　 次 以上
+nbsp
+选择 去 美发店 染发 去 商场 购买 染发 产品 亲自 打理
+去 美发店 　 　 动手
+nbsp
+动手 染发 做到 以下 哪点 可多选
+上色 均匀 　 　 不沾到 头皮 　 　 不沾到 面部
+上色 后 不易 褪色
+nbsp
+选择 染发 产品 时 比较 看中 产品 可多选
+品牌 　 　 颜色 　 　 护发 指数
+健康 指数
+nbsp
+染发 会 致癌 说法 看
+很 重视 　 　 无所谓 　 　 知道 该染 还染
+nbsp
+染发 产品 头发 上 滞留 时间 选择
+分钟 　 　 分钟
+分钟 　 　 分钟 以上
+nbsp
+去 美发店 染发 时 会 要求 索看 染发剂 合格 证明
+会 要求 看 　 　 不看
+不知道 证明
+nbsp
+染发 一段时间 后 发 根部 滋长 出 新发 打理
+再次 染发 　 　 顺其自然
+nbsp
+知道 染发剂 中 何种 成分 头发 变 颜色
+知道 　 　 不知道
+nbsp
+知道 染发剂 中 头发 变 颜色 成分 人体 健康的 影响
+知道 　 　 不知道
+nbsp
+染发 动机 可多选
+漂亮 提升 人际 印象分
+想 生活 做 新 改变
+从众 大家 都 染发
+发质 不好 染 遮盖 效果
+染发 几乎 一种 自动化 需要 不染会 觉得 别扭
+终于 一件 事情 决定 控制
+nbsp
+以后 停止 染发 会
+感觉 焦虑 老 不染发 发色会 不均匀 影响 美观
+感觉 难受 戒掉 染发 瘾 太难
+无所谓 就让 头发 慢慢 变黑
+感觉 有点 遗憾 黑发 总会 显得 单调
+相当 接受 头发 终于 回复 自然 营养
+var newwin null function winopen url if newwin newwin closed newwin loadwin url win poll else newwin focus function loadwin url name width height var str scrollbars resizable location height height innerheight height width width innerwidth width if window screen var ah screen availheight var aw screen availwidth var xc aw width var yc ah height str left xc screenx xc str top yc screeny yc return window open url name str

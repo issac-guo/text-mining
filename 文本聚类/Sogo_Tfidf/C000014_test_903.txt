@@ -1,0 +1,50 @@
+足彩 胜负彩 期 调查
+上期
+本期
+下期
+开售
+停售
+卡利亚 vs 国米
+评
+胜 平 负
+切沃 vs 佛罗伦
+评
+胜 平 负
+恩波利 vs 阿斯科
+评
+胜 平 负
+拉齐奥 vs 帕尔玛
+评
+胜 平 负
+ac 米兰 vs 罗马
+评
+胜 平 负
+巴勒莫 vs 梅西纳
+评
+胜 平 负
+雷吉纳 vs 尤文
+评
+胜 平 负
+特雷维 vs 乌迪内
+评
+胜 平 负
+科隆 vs 比勒菲
+评
+胜 平 负
+拜仁 vs 多特 蒙
+评
+胜 平 负
+汉堡 vs 不来梅
+评
+胜 平 负
+杜伊斯 vs 美因兹
+评
+胜 平 负
+沙尔克 vs 斯图加
+评
+胜 平 负
+沃尔夫 vs 凯 泽斯
+评
+胜 平 负
+进入 评论
+var newwin null function winopen url if newwin newwin closed newwin loadwin url win poll else newwin focus function loadwin url name width height var str scrollbars resizable location height height innerheight height width width innerwidth width if window screen var ah screen availheight var aw screen availwidth var xc aw width var yc ah height str left xc screenx xc str top yc screeny yc return window open url name str

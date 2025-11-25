@@ -1,0 +1,18 @@
+摘要 微软公司 支持 之下 思科 发布 一项 客户关系 管理 crm 应用 cisco unified crm connector 应用 microsoft dynamics crm 紧密 集成 一起 帮助 中小企业 smb 快速访问 呼入 呼出 客户 信息 提高 运营 效率 客户服务
+近日 思科系统公司 宣布 微软公司 支持 之下 思科 发布 一项 客户关系 管理 crm 应用 cisco unified crm connector 应用 microsoft dynamics crm 紧密 集成 一起 帮助 中小企业 smb 快速访问 呼入 呼出 客户 信息 提高 运营 效率 客户服务
+cisco unified crm connector 提供 完整的 客户 信息 包括 现在 过去 购买 历史 销售 信息 订单 状态 账户 关系 计费 信息 cisco unified callmanager cisco unified callmanager express 接到 呼叫 后 cisco unified crm connector 自动 链接 microsoft dynamics crm 系统 界面 上弹 出 显示 客户 联系 记录 电话 记录 窗口 服务 代表 跟踪 呼叫
+信息 功能 远程 访问 现场 销售 服务 人员 快速 了解 解决方案 新 客户 数据 电话 信息 加载 系统 中 最新 客户 信息 下 一次 客户 互动
+微软公司 microsoft dynamics crm 产品部 总经理 brad wilson 说 思科 统一 通信 microsoft dynamics crm 集成 解决方案 帮助 公司 提高 员工 工作效率 客户 满意度 降低成本 思科 合作 使 提供 认可 集成 解决方案 帮助 企业 客户 之间 建立 更 具有 利润 潜力 关系
+cisco unified crm connector 特性
+cisco unified crm connector 中 全新 高级 特性 包括 创新的 互联网协议 ip 电话 服务 匹配 客户 呼入 记录 完整的 客户 信息 自动 传输 cisco unified ip 电话 ip 电话 查找服务 允许 用户 能够 显示 扩展 标记 语言 xml cisco unified ip 电话 查看 客户 联络 信息
+特性 还 包括 快速 轻松的 点击 拨号 功能 用于 访问 crm 联系 记录 跟踪 呼叫 持续时间 捕获 具体 呼叫 信息 cisco unified crm connector 相关 呼叫 信息 填充 microsoft crm 数据库
+使用 自动 呼叫 跟踪 功能 用户 查看 客户 相关 完整的 通信 历史
+greenstone farm credit services 信息系统 部副 总裁 dominic roberts 说 思科 微软公司 都 增长 型 企业 部署 网络化 应用 视为 战略性 目标 帮助 保持 竞争 优势 思科 产品 microsoft dynamics crm 解决方案 完美 集成 使 能够 更好 提供 更 一致的 客户 体验
+业务 代表 接听 客户 电话 说 感谢您 致电 greenstone 时 已经 这名 客户 了如指掌
+cisco unified crm connector 现已 能够 用于 cisco unified callmanager express cisco unified callmanager cisco unified contact center express 全新 crm 应用 现已 配备 自动检测 功能 识别 思科 ip 平台 正在 使用 之中
+产品 支持 广泛 cisco unified ip 电话 入门级 cisco unified ip 电话 g 直到 高级 cisco unified ip 电话 g
+渠道 伙伴 合作 机会
+思科 日前 还 宣布 启动 面向 思科 微软 合作伙伴 新 项目 faststart 提供 资源 帮助 销售 思科 统一 通信 microsoft dynamics crm 解决方案 思科 微软公司 现已 联合开发 出 全面的 渠道 伙伴 合作伙伴 自助 服务 网站 中小企业 客户 有效 提供 全面的 解决方案
+faststart 网站 包含 大量 自助 资源 cisco unified crm connector 下载 思科 微软 合作伙伴 定位器 销售 工具 演示 脚本 事件 收集箱 需求 生成 活动 套件 最终用户 内容 当地 活动 安排 微软 通行 全美 microsoft across america 巡回展 日程 申请表
+思科系统公司 中小企业 营销 部门 副总裁 peter alexander 说 全部 客户 互动 中 约 电话 进行 使用 思科 统一 通信 microsoft crm 集成 解决方案 实时 访问 客户 信息 smb 提高 员工 工作效率 客户 满意度
+cisco unified crm connector 现已 促销 产品 提供 思科 微软公司 位于 美国 加拿大 核心 合作伙伴

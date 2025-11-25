@@ -1,0 +1,32 @@
+函数 对称 题 不一定 按部就班 解 巧解 个人 经验 总结 以下 五 对称 题 巧解
+x a 对称 型
+例 设 a b x 轴上 两点 点 p 横坐标 pa pb 直线 pa 方程 x y 直线 pb 方程
+巧解 由题 可知 直线 pa 直线 pb x 对称
+∵ pa 直线 方程 x y x y
+∴ pb 直线 方程 x y x y
+总结 求 直线 ax by c x a 对称 直线 方程 先 写成 a x a by c aa 形式 再 写成 a a x by c aa 形式 化简 后 所求 值
+应用 求 直线 x y x 对称 直线 方程
+∵ x y 写成 x y ∴ 直线 方程 x y x y
+二 y b 对称 型
+例 直线 l 直线 l y 对称 已知 l 方程 x y l 方程
+巧解 ∵ l 方程 x y x y
+∴ l 方程 x y x y
+总结 求 直线 ax by c y b 对称 直线 方程 先 写成 ax b y b c bb 形式 再 写成 ax b b y c bb 形式 化简 后 所求 值
+应用 求 直线 x y y 对称 直线 方程
+∵ x y ∴ 直线 方程 x y x y
+三 y x 对称 型
+类型 说 明白 点 求 反函数 用求 反函数 方法 做 情况 下 较为 简便
+四 y x 对称 型
+例 直线 l 直线 l y x 对称 已知 l 方程 x y l 方程
+巧解 ∵ l 方程 x y ∴ l 方程 y x x y
+总结 求 直线 ax by c y x 对称 直线 方程 只 需 x 换成 y y 换成 x 化简 后 所求 值
+应用 求 直线 x y y x 对称 直线 方程
+∵ x y ∴ y x x y
+五 原点 对称
+例 直线 l 直线 l 原点 对称 已知 l 方程 x y l 方程
+巧解 ∵ l 方程 x y ∴ l 方程 x y x y
+总结 求 直线 ax by c 原点 对称 直线 方程 只 需 x 换成 x y 换成 y 化简 后 所求 值
+应用 求 直线 x y 原点 对称 直线 方程
+∵ x y ∴ x y x y
+nbsp
+来源 搜狐 教育 社区

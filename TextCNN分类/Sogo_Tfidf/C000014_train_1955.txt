@@ -1,0 +1,116 @@
+nbsp 胜平负 a 期
+玩法 名
+胜平负 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+亚 nbsp 眠 迪 nbsp 琼
+nbsp nbsp nbsp nbsp
+场
+勒 阿弗 伊斯特
+nbsp nbsp nbsp nbsp
+场
+萨托鲁 古格奴
+nbsp nbsp nbsp nbsp
+场
+蒙彼利 巴斯蒂
+nbsp nbsp nbsp nbsp
+场
+布雷斯 卡 nbsp 昂
+nbsp nbsp nbsp nbsp
+场
+拉瓦尔 克莱蒙
+nbsp nbsp nbsp nbsp
+场
+兰 nbsp 斯 色 nbsp
+nbsp nbsp nbsp nbsp
+场
+瓦朗谢 洛里昂
+nbsp nbsp nbsp nbsp
+净 销售额
+应派 奖金
+盘单 双数 a 期
+玩法 名
+盘单 双数 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+亚 nbsp 眠 迪 nbsp 琼
+nbsp 下单 nbsp
+场
+勒 阿弗 伊斯特
+nbsp 下双 nbsp
+场
+萨托鲁 古格奴
+nbsp 下双 nbsp
+场
+蒙彼利 巴斯蒂
+nbsp 下双 nbsp
+场
+布雷斯 卡 nbsp 昂
+nbsp 上单 nbsp
+场
+拉瓦尔 克莱蒙
+nbsp 上单 nbsp
+场
+兰 nbsp 斯 色 nbsp
+nbsp 上单 nbsp
+场
+瓦朗谢 洛里昂
+nbsp 下单 nbsp
+净 销售额
+应派 奖金
+单场 比分 a 期
+玩法 名
+单场 比分 a
+奖期 号
+开奖 时间
+奖级
+主队 vs 客队
+中奖 注数
+单注 奖金
+应派 奖金
+sp 值
+场
+nbsp nbsp nbsp nbsp
+场
+nbsp nbsp nbsp nbsp
+场
+亚 nbsp 眠 迪 nbsp 琼
+nbsp
+场
+勒 阿弗 伊斯特
+nbsp
+场
+萨托鲁 古格奴
+nbsp
+场
+蒙彼利 巴斯蒂
+nbsp
+场
+布雷斯 卡 nbsp 昂
+nbsp
+场
+拉瓦尔 克莱蒙
+nbsp
+场
+兰 nbsp 斯 色 nbsp
+nbsp
+场
+瓦朗谢 洛里昂
+nbsp
+净 销售额
+应派 奖金
+nbsp

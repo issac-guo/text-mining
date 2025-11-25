@@ -1,0 +1,10 @@
+摘要 times reader windows vista 新 显示 特性 windows presentation foundation 用户 提供 强大的 屏幕 阅读 体验 vista 新 技术支持 下 times reader 新闻 专栏 用户 屏幕 窗口 尺寸 进行 自动 排列 用户 个性化 设置 专栏 排列 新闻 有限 程度 进行 偏好 阅读
+纽约时报 微软公司 宣布 应用 下一代 windows 操作系统 首款 软件产品 times reader 款 软件 充分利用 微软 windows vista 网络 客户端 功能 优势 用户 提供 强大的 纽约时报 在线 离线 阅读 体验
+times reader 报纸 网络 户动 媒体 合作的 重要 一步 纽约时报 主席 出版 人 arthur sulzberger 表示 满足 读者 网络新闻 发布 方式 强烈 需求 寻找 契机 技术 依托 纽约 时代周刊 独一无二的 新闻 内容 提供 更 读者
+times reader windows vista 新 显示 特性 windows presentation foundation 用户 提供 强大的 屏幕 阅读 体验 vista 新 技术支持 下 times reader 新闻 专栏 用户 屏幕 窗口 尺寸 进行 自动 排列 用户 个性化 设置 专栏 排列 新闻 有限 程度 进行 偏好 阅读 当然 字体 最 基本 格式 随意 更改 再也 不必 面对 枯燥 times 字体
+times reader 软件架构 方面 纽约 时代周刊 还 利用 windows vista winfx 文件 架构 大大简化 开发 难度 成本
+times reader 特性 提供 报纸 视觉 感受 利用网络 软件 便利 及时 进行 更新 升级 多媒体 网络连接 加入 新闻 内容 之中 提供 更 强大的 新闻 索引 功能
+支持 离线 在线 阅读 上 飞机 前 同步 好 最新 新闻 内容 飞机 上 阅读 笔记本 中 存储 新闻资料
+支持 新闻 文档 注释 标记 功能
+某一 日期 主题 所有 新闻 图片 放映 打印 功能
+支持 本地 存储 新闻 内容

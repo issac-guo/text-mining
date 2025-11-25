@@ -1,0 +1,23 @@
+nbsp nbsp nbsp 旅游 咨询处
+nbsp nbsp nbsp a 慕尼黑 旅游 中心
+nbsp nbsp nbsp 地址 sendlinger strasse
+nbsp nbsp nbsp tel
+nbsp nbsp nbsp email
+nbsp nbsp nbsp website www muenchen tourist de
+nbsp nbsp nbsp 开门 时间 ouml ffnungszeiten
+nbsp nbsp nbsp 周一 周五
+nbsp nbsp nbsp 周六
+nbsp nbsp nbsp 周日
+nbsp nbsp nbsp 节日
+nbsp nbsp nbsp
+nbsp nbsp nbsp 周一 周六 mo sa
+nbsp nbsp nbsp 周日 so
+nbsp nbsp nbsp b 火车站 旅游 咨询处
+nbsp nbsp nbsp 地址 im hauptbahnhof
+nbsp nbsp nbsp tel
+nbsp nbsp nbsp 开门 时间 周一 周六
+nbsp nbsp nbsp 周日 －
+nbsp nbsp nbsp c 市政厅 内 旅游 咨询处
+nbsp nbsp nbsp 地址 marienplatz
+nbsp nbsp nbsp 开门 时间 周一 周五 －
+nbsp nbsp nbsp 周六 －

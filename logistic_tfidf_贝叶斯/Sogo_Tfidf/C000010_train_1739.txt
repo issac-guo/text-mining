@@ -1,0 +1,11 @@
+cnet 科技 资讯网 国际 报道 数据库 市场 瞬息万变 mysql 首席 执行官 martin mickos 先是 称呼 甲骨文公司 某项 产品 残废 软件 crippleware 几分钟 后 盛赞 公司 年度 最佳 伙伴
+mickos mysql 使用者 会议 演说 中力 捧 甲骨文 却 严词 批评 产品 反复 原因 在于 mysql 仰赖 甲骨文 收购 innodb 软件 甲骨文 ibm 反制 mysql 数据库 市场 窜 纷纷 推出 免费的 入门级 产品
+仍属 开放 源代码 软件 innodb 存储 引擎 拥有 mickos 坚定 支持 说 甲骨文 签下 好几年 新约
+mickos 贬为 残废 软件 锁定 低价位 客层 免费 数据库 甲骨文 express edition ibm db community edition
+mickos 表示 express edition 毫无 使用 自由 可言 竟敢 自称 free 免费 亦 可谓 自由 一家 公司 提供 免费 封闭 源代码 版本 目的 升级 非常 贵 版本 才 有利可图
+相反的 mickos 认为 mysql 开放 源代码 数据库 公司 没有 向上 销售 顾客 修补 错误 社区 支持 社区活动 获利 说 最棒 网站 都 mysql 支持者 每个 月 都 请益
+开放 源代码 公司 挑战 专有 软件 巨人 并非 新鲜事 mickos 优势 mysql 营收 高达 万美元 知名 网站 google 雅虎 pokerroom com 都 仰仗 软件 甲骨文 试图 收购 mysql
+本周 公司 宣布 惠普 签下 三年 合作 约定 去年 月 刚 上任 惠普 开放 源代码 linux 组织 副总 chritine martino 表示 惠普 转售 mysql 软件 提供 支持 参与 联合 营销 训练 活动
+mickos 相当 看好 mysql 使用 最 广泛 innodb 引擎 三个 年度 伙伴 奖 颁给 甲骨文 号 员工 服务器 科技 产品 策略 副总 ken jacobs
+尽管如此 mysql 并非 完全 依赖 inndb 公司 正 朝向 插入式 架构 发展 不同 引擎 皆 插入 mysql 提供 验证
+mysql 自行 开发 引擎 名为 falcon solid information technology 合作开发 引擎 soliddb soliddb 甲骨文 innodb 都 参加 验证 计划

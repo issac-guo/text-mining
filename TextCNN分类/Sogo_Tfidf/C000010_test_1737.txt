@@ -1,0 +1,7 @@
+cnet 科技 资讯网 国际 报道 微软 表示 企业 客户 要求 windows vista 中 防火墙 缺省 状态 下 关闭 一半儿
+windows vista 中 防火墙 能够 过滤 进入 系统 信息 能够 过滤 系统 发送 信息 windows xp sp 中 防火墙 相比 进步 只能 过滤 进入 系统 信息
+微软 表示 缺省 状态 下 vista 中 防火墙 只能 过滤 进入 系统 信息 说 降低 防火墙 保护 水平 目的 方便 企业 客户
+微软 一名 代表 接受 zdnet australia 采访 时说 微软 进行 这一 变化 原因 收到 用户 强烈 反馈 尤其 大 企业 客户 政府 机构 声称 更 希望 管理员 水平 上 管理 这一 功能
+安全 专家 迈克尔 表示 微软 已经 发现 开发 全方位 保护 防火墙 难度 太高 放弃 对系统 发出 信息 过滤 表明 微软 没有 忽视 不太 精通 技术 客户
+防火墙 目的 保护 企图 进入 系统 恶意 信息 不是 保护 用户
+微软 称 防火墙 vista 操作系统 中 第一道 屏障 user account control windows defender ie 保护模式 新 功能 windows firewall windows update 改进 携手 帮助 windows vista pc 抵御 恶意代码 攻击

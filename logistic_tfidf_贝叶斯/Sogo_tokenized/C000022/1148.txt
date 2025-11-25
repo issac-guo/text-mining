@@ -1,0 +1,62 @@
+function processform form var xf hc new array var roll call hc length for i roll call i i hc i if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc if form c checked hc for i roll call i i xf hc i 	 form answer value 分为 xf 分
+领导 能力 人
+领导者 跟随者
+别人 拜托 帮忙 很少 拒绝
+否
+避免 人 发生争执 不愿 发表意见
+nbsp
+否
+遵守 法规
+nbsp nbsp
+否
+经常 别人 说 抱歉
+nbsp nbsp
+否
+有人 笑 身上 衣服 会 再 穿 一遍
+nbsp nbsp
+否
+永远 走 时髦的 前列
+nbsp nbsp
+否
+曾经 穿 那种 好看 却 不舒服的 衣服
+nbsp nbsp
+否
+开车 坐车 时 曾经 咒骂 驾驶者
+nbsp nbsp
+否
+反应 较慢 人 没有 耐心
+nbsp nbsp
+否
+经常 对人 发誓
+nbsp nbsp
+否
+经常 对方 觉得 差劲
+nbsp nbsp
+否
+曾经 大力 批评 电视 上 言论
+nbsp nbsp
+否
+请 工人 没有 做好 会 反应
+nbsp nbsp
+否
+惯于 坦白 想法 不考虑 后果
+nbsp nbsp
+否
+不轻易 忍受 别人 人
+nbsp nbsp
+否
+人 争论 时 总爱争 赢
+nbsp nbsp
+否
+总是 别人 做 重要的 事
+nbsp nbsp
+否
+喜欢 钱 投资 财富 上 胜过 个人成长
+nbsp nbsp
+否
+故意 穿着 上 吸引 注意
+nbsp nbsp
+否
+不喜欢 标新立异
+nbsp nbsp
+否

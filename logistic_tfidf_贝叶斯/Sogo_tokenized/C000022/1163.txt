@@ -1,0 +1,80 @@
+cur
+font size px color ff font family 宋体
+wtm
+font size px color ffffff font family 宋体
+chn
+font size px font family 宋体
+bhn
+font weight bold font size px font family 宋体
+hdr
+font weight bold font size px font family 宋体
+itm
+font size px font family 宋体
+eng
+font size px font family arial helvetica 宋体
+line
+font size px line height font family 宋体 arial narrow times new roman
+nine
+font size px color line height font family 宋体 arial narrow times new roman
+title
+font weight bold font size px color cc font family 宋体 arial narrow times new roman
+tnocolor
+font weight bold font size px font family 宋体 arial narrow times new roman
+head
+font weight bold font size px color font family 宋体 arial narrow times new roman
+td
+font size px font family 宋体
+style color ff
+style color cc
+style color cc ff
+style color cc
+style color cc ff
+function processform form var xf var flag var h new array for i i xf xf xf
+function processform form var xf xf xf var flag var h new array for i ixf xf xf form answer value 　 　 成为 专断 型 领导人 倾向 if flag xf xf xf xf form answer value 　 　 成为 民主型 领导人 倾向
+if flag xf xf xf xf form answer value 　 　 成为 自由放任 型 领导人 倾向
+类型 领导者
+一位 领导 遇到 下列 道 问题 时会 选择 将要 升任 领导 职位 会 做 请 测试 一下
+经营 咖啡馆 音乐 茶座 一类 行业
+a 　 b 否
+平常 决定 付诸实施 前 认为 说明 理由 价值
+a 　 b 否
+领导 部下 工作 监督 还 从事 规划 草拟 细节 管理性 工作 认为
+a 　 b 否
+管辖 部门 一位 陌生人 知道 部下 最近 录用 人 会 不介绍 先 问 姓名
+a
+　 b
+否
+流行 走近 部门 部下 追求 流行
+a 　 b 否
+部下 工作 之前 一定 目标 方法 提示
+a
+　 b
+否
+部下 过分 亲近 会 失去 部下 尊敬 远离 比较好 认为
+a 　 b 否
+郊游 之日 知道 大部分 人 都 希望 星期六 去 方面 判断 认为 星期日 好 是否 意识 不要 作主 大家 投票 好
+a
+　 b
+否
+想要 部下 做 一件 事情 一件 都 做 事 一定 以身作则 跟随
+a 　 b 否
+认为 人 撤职 不困难
+a
+　 b
+否
+． 越 能够 亲近 部下 越 能够 有效 领导 认为
+a 　 b 否
+． 花 不少 时间 拟定 问题 解决方案 交给 部下 却 找 方案 毛病 不生 气 问题 依然 没有 解决 感到 坐立不安
+a 　 b 否
+． 坚决 处罚 违纪者 防止 违纪 最佳 办法 赞成
+a 　 b 否
+． 问题 处理方式 受到 批评 认为 宣布 意见 决定 倒不如 说服 部下 相信
+a 　 b 否
+． 是否 部下 自由 外人 私事 而会 唔
+a 　 b 否
+． 认为 部下 不应该 对付 存有 二心
+a 　 b 否
+． 亲自 解决问题 任命 解决问题 委员会 认为
+a 　 b 否
+． 不少 专家 认为 团体 里 发生 意见 不同 很 正常的 有人 认为 团结 愿望 出发 意见 不同 团体 弱点 赞成 第一种 看法
+a 　 b 否

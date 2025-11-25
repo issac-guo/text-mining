@@ -1,0 +1,10 @@
+双方 协作 使 高通公司 芯片组 支持 windows mobile 操作系统
+enet 硅谷动力 消息 近日 美国高通公司 微软公司 共同 宣布 一项 协作 计划 高通公司 mobile station modem msm 芯片组 上 装备 微软公司 windows mobile 操作系统 双方 协作 使 设备 制造商 利用 msm 芯片组 开发 出 大众 价格 功能丰富 极具 吸引力 支持 windows mobile 手机 缩短 产品 研发 时间
+高通公司 高度 集成 msm 解决方案 上 运行 windows mobile 平台 延长 电池 使用 时间 使 用户 充分 享用 多种 企业 娱乐 应用 microsoft office mobile windows media player mobile 第三方 应用
+高通公司 msm 芯片组 上 支持 windows mobile 下一代 更 小 更 轻 外观 更具 吸引力 手机 带来 熟悉的 软件 体验 高通公司 cdma 技术 集团 总裁 桑杰 贾博士 说 用户 更 快 设计 出 具备 融合 平台 双处理器 解决方案 优势 经济 富有 创意 移动 终端设备
+知道 移动 运营商 渴望 大众 价格 基于 windows mobile 移动 终端产品 系列 吸引 维系 用户 越来越 用户 同样 希望 一种 熟悉 易用 软件 体验 使用 诸如 移动 电子邮件 office 提高 生产 效率 应用 微软 移动 嵌入式 设备 电信 部门 高级 副总裁 pieter knook 说 高通公司 创新性 硬件平台 全方位 软件 体验 结合 一起 能够 满足用户 这种 需求
+有助于 设备 制造商 移动 运营商 开发 销售 更 广泛 移动 设备 增加收入
+微软公司 高通公司 正 全面 集成 测试 高通公司 融合 平台 xxx 系列 msm 芯片组 上 支持 windows mobile 操作系统 高通公司 系列 芯片组 集成 arm 应用 处理器 arm 调制 处理器 具有 双核心 架构 提供 卓越的 处理 性能
+此次 测试 集成 省去 通常 需 用户 开发 工作 手机 制造商 能够 更 轻松 开发 出 使用 融合 平台 msm 芯片组 支持 windows mobile 移动 终端 缩短 产品 上市 需 时间 设备 制造商 还 充分利用 cdma xev do umts 调制解调器 功能 集成 融合 平台 msm 芯片组 launchpad 套件 提供 硬件加速 多媒体 功能 支持 百万 像素 拍照 d 图形 辅助 gps 功能
+高通公司 预计 下半年 推出 支持 windows mobile 融合 平台 msm 芯片组 微软公司 未来 分销 windows mobile 中 增加 用于 高通公司 融合 平台 解决方案 板卡 支持 开发包 board support package 无线 接口 层 radio interface layer
+预计 使用 msm 解决方案 支持 windows mobile 智能手机 上市

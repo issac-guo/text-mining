@@ -1,0 +1,90 @@
+nbsp 第一页
+科技 术语 汉译
+术语 表示 某一 专门 概念 词语 科技 术语 科技 方面 表示 某一 专门 概念 词语 翻译 时要 十分注意 不能 疏忽
+英语 科技 术语 特点 词义 繁多 专业性 强 翻译 时 必须 专业 内容 谨慎 处理 稍 不注意 会 造成 很大 错误 如有 人 the
+newly developed picture tub 最新 研制成功 显像管 错译 新近 发展 画面 有人 a unique
+instant picture
+system 独特的 瞬时 显像 装置 错译 独快 图像 系统 再 cassette 术语 为例 方面 意思 之外 录音磁带 方面 两个 意思 一为 装填 式 磁带盒 一为 盒式磁带
+究竟 应译 意思 上下文 具体 意思 去 分析判断 进口 收录 两用机 使用 说明书 上 checking
+the cassette to insert cassette 两个 小标题 究竟 应当 译 看来 分别
+译 检查 盒式磁带 装 上 盒式磁带 分别 译 检查 磁带盒 装 上 磁带盒 更好
+二 科技 英语 中 倍数 增减 包括 比较 汉译
+倍数 增加 译法
+英语 中说 增加 多少倍 都 基数 包括 在内 表示 增加 后 汉语 里 所谓 增加 多少倍 只 表示 纯粹 增加 数量 英语 里 凡是 表示 倍数 增加 句型 汉译 时 都 译成 几倍 增加 n 倍
+便于 查阅 现将 英语 中 表示 倍数 增加 表达法 译法 归纳如下
+a the production of various stereo recorders has been increased four times
+as against 立体声 录音机 产量比 增加 三倍
+b the output of color television receivers increased by a factor of last
+year 去年 彩色电视 接收机 产量 增加 二倍
+应当 指出 书 认为 by 后面 倍数 净 增加 倍数 汉译 时 应译 净 增加 多少倍 不该 减 一倍 本人 认为 这种 译法 未必 妥当 by n
+times 意思 n 数乘 increased by times × 之意 相比 显然 增加 四倍 不是 五倍
+倍数 比较 译法
+n times larger than 比较 对象 表示 大小 n 倍 大 n 倍 this
+thermal power plant is four times larger than that one 热电站 热电站 大 三倍
+是因为 英语 倍数 比较 表达 上 传统 习惯 larger than 等于 as large
+as 汉译 时 不能 只 字面上 理解 其译 大 n 倍 而应 其译 n 倍 大 n 倍
+n times as 原级 as 比较 对象 表示 n 倍 iron is almost three
+times as heavy as aluminum 铁 重量 几乎 铝 三倍
+倍数 减少 译法
+英语 中 表示 倍数 减少 句型 汉译 时 都 换成 分数 不能 字面 意义 译成 减少 多少倍 汉语 不用 这种 表达方式 应当 译成 减少 几分 减少 几分
+所说 增减 指 都 差额 差额 应当 原来 数量 标准 不能 减少 后 数量 作 标准 英语 表示 倍数 减少 时 第一种 表达方式
+减少 意义 谓语 by a factor o f n by n times 这种 表达法 意思 成 n 倍 减少 减少 前 数量 减少 后 数
+the automatic assembly line can shorten the assembling period by ten
+times 自动 装配线 能够 缩短 装配 期 十分 九
+this metal is three times as light as that one
+这种 金属 那种 金属 轻 三分之二 第二种 表达方式 n times 减少 意义 比较级
+三 科技 英语 中 部分 否定句 汉译
+英语 否定 结构 中 习惯用法 问题 部分 否定句 表示 意思 不能 按字 面 顺序 译成 汉语 翻译 时要 特别注意
+英语 中 含有 全体 意义 代词 副词 all every both always altogether
+entirely 统称 总括 词 用于 否定 结构 时 不是 表示 全部 否定 只 表示 一部分 否定
+汉译 时 不能 译作 都 不而 应译 并非 都 不都
+all of the heat supplied to the engine is not converted into useful
+work 并非 供给 热机 所有 热量 都 转变 有用的 功 错译 所有 供给 热机 热量 都 没有 转变 有用的 功
+every one cannot do these tests 并非 人人 都 做 试验 错译 每个 人 都 不能 做 试验
+both instruments are not precise 两台 仪器 不都 精密的 错译 两台 仪器 都 不是 精密的
+this plant does not always make such machine
+tools 工厂 不总是 制造 机床 错译 工厂 总是 不制造 机床
+总括 词 肯定 式 谓语
+含 否定 意义 单词 时 表示 全部 否
+all germs are invisible to the naked eye 细菌 都 肉眼 看不见的
+every design made by her is impossible of execution
+做 设计 都 不能 执行
+both data are incomplete 两个 数据 都 不完整
+in practice error sometimes always seems
+unavoidable 在实践中 差错 有时 似乎 总是 不可避免的 第二页
+nbsp
+四 定语 从句 汉译
+比较 短 较长 但汉译 后 放在 修饰语 之前 仍然 很 通顺 放在 修饰语 之前 这种 译法 叫做 逆序 合 译法
+the speed of wave is the distance it advances per unit time
+波速 波 单位 时间 内 前进 距离
+the light wave that has bounced off the reflecting surface is called the
+reflected ray 反射 表面 跳回 光波 称为 反射线
+stainless steel hick is very popular for its resistance to rusting
+contains large percentage of chromium 具有 突出 防锈 性能 不锈钢 含铬 百分比 很 高
+定语 从句 较长 不长 但汉译 时 放在 修饰语 之前 实在 不通顺 后置 词组 分句 这种 译法 叫做 顺序 分 译法
+each kind of atom seems to have a definite number of hands that it can
+use to hold on to others
+一种 原子 似乎 都 一定 数目 手 用来 抓牢 原子 顺序 分 译法 一种 原子 似乎 都 一定 数目 用于 抓牢 原子 手
+逆序 合 译法 这句 限制性 定语 从句 不长 但用 顺序 分 译法 译出 译文 比用 逆序 合 译法 更为 通顺
+let ab in the figure above represent an inclined plane the surface of
+which is smooth and unbending
+设上 图中 ab 代表 倾斜 平面 表面 光滑 不弯 顺序 分 译法
+设上 图中 ab 代表 表面 光滑 不弯 倾斜 平面 逆序 合 译法 上面 两种 译法 看来 顺序 分 译法 比用 逆序 合 译法 更为 通顺 简明
+定语 从句 较长 主句 关联 不紧密 汉译 时 独立 句 放在 主句 之后 这种 译法 仍然 顺序 分 译法
+such a slow compression carries the gas through a series of states each
+of which is very nearly an equilibrium state and it is called a quasi static or
+a nearly static process
+缓慢 压缩 使 这种 气体 经历 一系列 状态 状态 都 很 接近 平衡 状态 叫做 准 静态 过程 近似 稳定 过程
+friction wears away metal in the moving parts which shortens their
+working life
+运动 部件 间 摩擦力 使 金属 磨损 缩短 运动 部件 使用寿命
+there
+be 句型 中 限制性 定语 从句 汉译 时 往往 主句 中 主语 定语 从句 溶合 一起 译成 独立 句子 这种 译法 叫做 溶 合法 拆 译法
+there are bacteria that help plants grow others that get rid of dead
+animals and plants by making them decay and some that live in soil and make it
+better for growing crops
+细菌 帮助 植物 生长 细菌 腐蚀 消除 死去 动物 植物 细菌 生活 土壤 里 使 土壤 变得 种植 庄稼 更 好处
+there is a one seated which you could learn to drive in fifty
+minutes
+一种 单座式 汽车 五十分钟 学会 驾驶
+nbsp
